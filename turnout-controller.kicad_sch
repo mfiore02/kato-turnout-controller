@@ -1,0 +1,77 @@
+(kicad_sch (version 20260101) (generator "eeschema") (generator_version "10.0")
+
+  (uuid e022f094-4303-475e-a535-6535dfe7fd21)
+
+  (paper "A4")
+
+  (lib_symbols
+  )
+
+  (sheet (at 30.0 40.0) (size 50.0 30.0) (fields_autoplaced yes)
+    (stroke (width 0.0006) (type default))
+    (fill (color 0 0 0 0.0000))
+    (uuid "8ae165df-f9fa-4dbc-8d43-cf004c393de6")
+    (property "Sheetname" "Power" (at 32.54 38.73 0)
+      (effects (font (size 1.27 1.27)) (justify left bottom))
+    )
+    (property "Sheetfile" "power.kicad_sch" (at 32.54 71.27 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (instances
+      (project "turnout-controller"
+        (path "/e022f094-4303-475e-a535-6535dfe7fd21" (page "2"))
+      )
+    )
+  )
+  (sheet (at 100.0 40.0) (size 50.0 30.0) (fields_autoplaced yes)
+    (stroke (width 0.0006) (type default))
+    (fill (color 0 0 0 0.0000))
+    (uuid "a9e57e60-1ffe-4b18-a825-03c117dd818c")
+    (property "Sheetname" "I2C Bus & Expanders" (at 102.54 38.73 0)
+      (effects (font (size 1.27 1.27)) (justify left bottom))
+    )
+    (property "Sheetfile" "bus.kicad_sch" (at 102.54 71.27 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (instances
+      (project "turnout-controller"
+        (path "/e022f094-4303-475e-a535-6535dfe7fd21" (page "3"))
+      )
+    )
+  )
+  (sheet (at 30.0 90.0) (size 50.0 30.0) (fields_autoplaced yes)
+    (stroke (width 0.0006) (type default))
+    (fill (color 0 0 0 0.0000))
+    (uuid "78de7d74-f6fa-4b34-938f-9e5c9464570a")
+    (property "Sheetname" "Turnout Drivers" (at 32.54 88.73 0)
+      (effects (font (size 1.27 1.27)) (justify left bottom))
+    )
+    (property "Sheetfile" "drivers.kicad_sch" (at 32.54 121.27 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (instances
+      (project "turnout-controller"
+        (path "/e022f094-4303-475e-a535-6535dfe7fd21" (page "4"))
+      )
+    )
+  )
+  (sheet (at 100.0 90.0) (size 50.0 30.0) (fields_autoplaced yes)
+    (stroke (width 0.0006) (type default))
+    (fill (color 0 0 0 0.0000))
+    (uuid "98d62b32-a406-411f-b500-ab9d16f96841")
+    (property "Sheetname" "Panel I/O" (at 102.54 88.73 0)
+      (effects (font (size 1.27 1.27)) (justify left bottom))
+    )
+    (property "Sheetfile" "panel.kicad_sch" (at 102.54 121.27 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (instances
+      (project "turnout-controller"
+        (path "/e022f094-4303-475e-a535-6535dfe7fd21" (page "5"))
+      )
+    )
+  )
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+)

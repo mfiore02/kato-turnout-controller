@@ -1,0 +1,14 @@
+# KiCad local/transient files
+*.lck
+~*.lck
+*.kicad_prl
+*-backups/
+fp-info-cache
+_autosave-*
+*.bak
+*_drc_violations.json
+
+# Tool scratch
+.mcp-backups/
+freerouting/
+backup-v0/
