@@ -37890,5 +37890,77 @@
 			)
 		)
 	)
+	(group "Turnout 1"
+		(uuid "77bc5e9d-ade7-4347-97f2-29cbe76307a1")
+		(members "472d08f4-4762-4eea-8009-9616536a7dec" "58d77aa9-2417-4135-a9d8-e6caed1a3675" "a0bfc2d4-0d52-4551-8a85-acee100db974" "437b67f0-f404-4c8a-b127-ef5969f9db9b" "a5171213-b335-49ea-9617-22214ef85bbd")
+	)
+	(group "Turnout 2"
+		(uuid "a7bc067c-bdc3-4f74-a2a0-76947dda8939")
+		(members "951b9c3d-eee6-440f-973f-46a37b4ff0d8" "952aa5df-8d2b-4cf1-8cba-078d913de175" "6a94f9e7-0f96-48de-950a-d8c5236533a4" "aa1644ce-b95d-4412-89fa-44ac27420a34" "3a5d6a5d-6d85-4f76-9773-e75beeb78bc4")
+	)
+	(group "Turnout 3"
+		(uuid "3749b775-47a4-4148-8914-4ceeb8e1a730")
+		(members "afc69dce-cf5c-4121-8b23-305ca1396795" "0ae4bd1a-f2a4-45bf-b6a0-6bc71ba18a58" "8686fe88-3c07-4007-86e4-69b761f83d3a" "70fa2f83-87bb-4084-8ab9-9bd0afac5361" "b36205f2-818b-4623-9d02-33037803a3f6")
+	)
+	(group "Turnout 4"
+		(uuid "d4a037a8-da05-4800-a36d-409121e7b8e9")
+		(members "73ee00c9-1f51-479f-bb3d-7c7ac7035780" "533db0e2-a7bf-4ba4-9cc2-14e5c566c8f7" "4b19f3e0-55bc-4733-96bf-da108c05ab8c" "c55ea415-d8f7-486e-9147-9e3cd912949e" "14f20c27-8d35-4366-89e9-b0c7bc8ba666")
+	)
+	(group "Turnout 5"
+		(uuid "0ec6ba21-1853-45d4-801e-9f45a1cbe606")
+		(members "77949f24-4462-4244-a104-5d049271a63e" "8492c9d8-1a47-4f9b-ad41-3ee026fe9fb2" "b30c3430-9c3e-499a-8305-08aa58eee654" "81ed69f4-d5cc-4d06-8611-8873c4df0042" "96eb78db-c485-4f6b-832b-aebf6e09995e")
+	)
+	(group "Turnout 6"
+		(uuid "322bab09-9941-4205-963d-b75f8e586d51")
+		(members "4d61716d-9def-41c4-a4b7-19e9787c716d" "09cac0fb-b0a5-4052-ab3c-ef81ab398971" "c02fb334-097a-4693-87d3-f7f1ebfb365b" "4562780b-7e05-4c8d-846f-e2a4667f008b" "caa5b59f-fee7-486e-8f9d-4d2b337b3d17")
+	)
+	(group "Turnout 7"
+		(uuid "acdc9ac6-5c69-41b9-9175-ac081ef2d7bb")
+		(members "73b86c1c-9489-45b3-9e75-562bf424d9a9" "f5c83c46-1348-4c23-b7c4-591b80e6ba65" "a169616b-7820-4720-9186-29b11b22e19b" "9f6f2852-f36c-4158-8e08-39e8b6e3bbe7" "1578738f-5520-429f-91fb-61bf16ce2516")
+	)
+	(group "Turnout 8"
+		(uuid "88bb246d-3c8b-465e-a8d4-83e94beeb2ad")
+		(members "3f96ccf3-e99b-4842-9b00-be6451b69cff" "3f5dcdd1-7277-49f9-be3b-5b26e65d7147" "e4630bd2-0e27-40b2-a350-27cd5f35243d" "18932d26-1ac8-41ed-9796-f5527d2de81c" "091bc93a-2b61-4244-86e2-c32dea8fc74a")
+	)
+	(group "Panel 1-2"
+		(uuid "71b32944-8ce7-4b14-8886-7c1dcad5cb56")
+		(members "6e367579-5f34-4257-aef8-e18ad9a32232" "9e107f2d-0b5e-4450-8380-f4758d56da32" "4ec5eb50-4ed3-4018-9a24-ae6f71762bd5" "9400ed75-00a6-4c9f-afd3-98ccc00c9880" "10adc11a-0f1e-4d2c-92b3-a696efb76ca9")
+	)
+	(group "Panel 3-4"
+		(uuid "851e220e-9d30-4e50-8aa5-230733e0efe1")
+		(members "d12beddd-db51-4b22-a09c-c6746b7aed81" "4bf42f2b-09b9-40bf-88fb-ba1267d223be" "c216ab34-20bf-4bc7-acc5-3dbfae3fad3b" "e970d014-203e-464a-97c3-4c2c71d1cc93" "d1335790-2640-4140-95d1-1f6bd307a325")
+	)
+	(group "Panel 5-6"
+		(uuid "0cb13ab8-7ddf-479e-b930-04c226ecee7c")
+		(members "aa3634c1-f9cf-48af-a552-5d943572eca9" "c174dc62-6a15-4bad-96db-5616c4233164" "cf02751c-f04b-4348-84d8-966748547850" "25301944-0937-41c4-8d21-fae05aaf9c65" "e952d5b9-80b9-4446-b830-c6ce7deca7ed")
+	)
+	(group "Panel 7-8"
+		(uuid "7f259219-2c23-490e-8e3f-e168932bb789")
+		(members "0a3b5a25-6617-4c99-944a-f6a09a4e8f62" "80e3a1ff-b9a8-4c51-b148-bf3065553b16" "49bf536e-8d15-4b36-8647-754175274539" "371781a7-7b34-4102-9238-b3cf5518975d" "2dc3a207-9931-434d-bc42-cf474c1293a9")
+	)
+	(group "Pull-up SDA"
+		(uuid "ad2a580e-80a5-486b-8354-326237a3a0e3")
+		(members "986db5cb-e5d9-4cd0-a084-ac032f51a646" "4ec757d8-8f19-4765-8966-d66a83ceda13")
+	)
+	(group "Pull-up SCL"
+		(uuid "ddb6f87a-b392-4092-b116-b4876e5b385a")
+		(members "0669a972-5542-4a67-a2ba-2efb63e40f25" "360708e6-3dc5-4938-b6b8-1e635bc2ec73")
+	)
+	(group "Pull-up INT"
+		(uuid "c1b2b8dc-b43d-4d1a-9cf9-f3297a8147ad")
+		(members "898b252d-a7f7-495f-a0d2-407d24c9982d" "2e9ea1d1-20bb-4b7e-8869-e67b8f621a2e")
+	)
+	(group "Strap A1"
+		(uuid "afaa58e2-e4a3-4572-ae1d-1a90b1a96b6e")
+		(members "c4a7f325-dbdb-45cd-bd5c-5e2218228e67" "8b25c6e2-ac5d-4097-8aef-113aa55755d3")
+	)
+	(group "Strap A2"
+		(uuid "e5634cad-83f2-4bcb-a788-7ab6243d78ed")
+		(members "dbf4949f-32eb-4045-aa87-8168a2cb7bb2" "b939db12-e47d-4e37-bb8d-ce6ba66eb588")
+	)
+	(group "Strap U1 A0"
+		(uuid "bd7644b7-5d56-4bcd-bfb6-0923fde29314")
+		(members "d22461bc-5146-4020-afb9-d066069d6e55" "0f72c38d-c276-4fd7-96b5-5412a9b12b78")
+	)
 	(embedded_fonts no)
 )
