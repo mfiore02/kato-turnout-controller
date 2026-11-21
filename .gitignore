@@ -12,3 +12,6 @@ _autosave-*
 .mcp-backups/
 freerouting/
 backup-v0/
+
+# Editor local history
+.history/
