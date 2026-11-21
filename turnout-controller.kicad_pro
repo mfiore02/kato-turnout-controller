@@ -743,7 +743,7 @@
       {
         "filename": "turnout-controller.kicad_sch",
         "name": "turnout-controller",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "e022f094-4303-475e-a535-6535dfe7fd21"
       }
     ],
     "used_designators": "",
@@ -752,7 +752,23 @@
   "sheets": [
     [
       "e022f094-4303-475e-a535-6535dfe7fd21",
-      "Root"
+      "turnout-controller"
+    ],
+    [
+      "8ae165df-f9fa-4dbc-8d43-cf004c393de6",
+      "Power"
+    ],
+    [
+      "a9e57e60-1ffe-4b18-a825-03c117dd818c",
+      "I2C Bus & Expanders"
+    ],
+    [
+      "78de7d74-f6fa-4b34-938f-9e5c9464570a",
+      "Turnout Drivers"
+    ],
+    [
+      "98d62b32-a406-411f-b500-ab9d16f96841",
+      "Panel I/O"
     ]
   ],
   "text_variables": {},
