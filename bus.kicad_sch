@@ -3418,6 +3418,328 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 63.5 50.8 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ffb43c00-c5da-43e7-96a2-0430085dd7f0")
+		(property "Reference" "JP2"
+			(at 60.96 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SDA PU"
+			(at 66.04 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 63.5 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 68.58 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "095465a4-35d5-45e4-9926-d2837270209f")
+		)
+		(pin "2"
+			(uuid "3b33c139-13a1-4261-8ee1-ad2d22275369")
+		)
+		(instances
+			(project "turnout-controller"
+				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
+					(reference "JP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 63.5 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f9698628-1d8e-45b2-a31b-9190afe6216f")
+		(property "Reference" "R7"
+			(at 67.31 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 67.31 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 61.722 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 63.5 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+    (property "LCSC" "C23162" (at 63.5 71.12 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+		(pin "1"
+			(uuid "cfbf4aae-164b-4834-9388-4b118b01aa8a")
+		)
+		(pin "2"
+			(uuid "ed895f39-ba97-4782-b724-ca2d17788e84")
+		)
+		(instances
+			(project "turnout-controller"
+				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
+					(reference "R7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 83.82 50.8 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f732c37b-5a38-4b2c-9f37-ae4d3a28b737")
+		(property "Reference" "JP3"
+			(at 81.28 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SCL PU"
+			(at 86.36 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 83.82 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 88.9 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5c8edcc8-f208-460a-bd00-c29038a78b25")
+		)
+		(pin "2"
+			(uuid "c79bd41e-adb5-46b3-90c6-39dec1ff2612")
+		)
+		(instances
+			(project "turnout-controller"
+				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
+					(reference "JP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 83.82 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0c8530b8-2513-40a5-81eb-944a8a01d1e9")
+		(property "Reference" "R8"
+			(at 87.63 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 87.63 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 82.042 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 83.82 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+    (property "LCSC" "C23162" (at 83.82 71.12 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+		(pin "1"
+			(uuid "1bbc9c60-626e-4e6c-8525-6b5d2291c4ae")
+		)
+		(pin "2"
+			(uuid "02aa7dde-9719-4f78-95ae-813ba9ed9e92")
+		)
+		(instances
+			(project "turnout-controller"
+				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
+					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 104.14 50.8 270)
 		(unit 1)
 		(body_style 1)
@@ -3572,6 +3894,489 @@
 			(project "turnout-controller"
 				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
 					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 35.56 127 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b35e091c-1f38-4a59-a043-f3b39d4ce9bb")
+		(property "Reference" "JP4"
+			(at 33.02 127.0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ADDR A1"
+			(at 38.1 127.0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 35.56 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 40.64 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "74e1914a-f49f-416b-a526-b675c3d02015")
+		)
+		(pin "2"
+			(uuid "7ea43234-799b-410d-9655-b37d6d3b6e72")
+		)
+		(instances
+			(project "turnout-controller"
+				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
+					(reference "JP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 35.56 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "99ded30b-1967-46e3-a7aa-9dc02405ed3c")
+		(property "Reference" "R9"
+			(at 39.37 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 39.37 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 33.782 147.32 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 35.56 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+    (property "LCSC" "C25804" (at 35.56 147.32 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+		(pin "1"
+			(uuid "99e6a95c-aaac-4390-92b6-a8ec2542ab60")
+		)
+		(pin "2"
+			(uuid "3de6308b-16ea-44b6-befd-4f1ceb28fdc2")
+		)
+		(instances
+			(project "turnout-controller"
+				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 58.42 127 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07a1de7a-5acc-41bb-a906-7205e03c6bd8")
+		(property "Reference" "JP5"
+			(at 55.88 127.0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ADDR A2"
+			(at 60.96 127.0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 58.42 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 63.5 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a38ee068-55cd-46af-9038-e79686a079ef")
+		)
+		(pin "2"
+			(uuid "1a6769d1-3a11-4090-b7f6-baad6d9fed90")
+		)
+		(instances
+			(project "turnout-controller"
+				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
+					(reference "JP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 58.42 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8d65d3e8-bc9e-41ac-b106-d48005c43c0a")
+		(property "Reference" "R10"
+			(at 62.23 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 62.23 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 56.642 147.32 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 58.42 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 58.42 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+    (property "LCSC" "C25804" (at 58.42 147.32 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+		(pin "1"
+			(uuid "7ad3774b-bf9a-468a-a676-1e269b12b33a")
+		)
+		(pin "2"
+			(uuid "4cd78c5c-658c-460a-bf8a-1b1eea83f640")
+		)
+		(instances
+			(project "turnout-controller"
+				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:SolderJumper_2_Open")
+		(at 81.28 127 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c32bd9f9-f804-47dd-8415-b3951228414c")
+		(property "Reference" "JP7"
+			(at 78.74 127.0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "U1 A0"
+			(at 83.82 127.0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+			(at 81.28 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 86.36 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ecd4bc88-55fb-41c1-aa6e-d6375d1081d0")
+		)
+		(pin "2"
+			(uuid "d290622d-ec78-4a69-abe7-1930e4c5516d")
+		)
+		(instances
+			(project "turnout-controller"
+				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
+					(reference "JP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 81.28 147.32 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7ffdd79a-fc8c-4c94-98de-85493d457f3d")
+		(property "Reference" "R29"
+			(at 85.09 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 85.09 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 79.502 147.32 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 81.28 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+    (property "LCSC" "C25804" (at 81.28 147.32 0)
+      (effects (font (size 1.27 1.27)) (hide yes))
+    )
+		(pin "1"
+			(uuid "b42dc52e-6e1d-4ebb-ae45-1644405b605f")
+		)
+		(pin "2"
+			(uuid "04907750-ce32-4290-8a91-77cc3c96d220")
+		)
+		(instances
+			(project "turnout-controller"
+				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -4915,6 +5720,46 @@
 		(uuid "59cbaefd-141b-49cc-a4db-51dd96193423")
 	)
 	(global_label "+5V"
+		(at 63.5 43.18 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4f7b206b-89e5-428c-b564-ab5ac6ac86aa")
+	)
+	(global_label "+5V"
+		(at 83.82 43.18 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8e8987fd-04e5-4d13-a3bf-a4abace55f6a")
+	)
+	(global_label "+5V"
+		(at 35.56 119.38 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "45a9ce3b-4efb-4c1a-a1de-362d0d92aa17")
+	)
+	(global_label "+5V"
+		(at 58.42 119.38 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7742822a-f8fe-4f15-9b38-0f8f475d9a35")
+	)
+	(global_label "+5V"
 		(at 104.14 43.18 90)
 		(effects
 			(font
@@ -4923,6 +5768,16 @@
 			(justify left)
 		)
 		(uuid "92dce3d0-273b-42a3-b33b-c805f6529d7d")
+	)
+	(global_label "+5V"
+		(at 81.28 119.38 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3ed3d1e1-b363-4ddb-94ef-a286512b1d9b")
 	)
 	(global_label "GND"
 		(at 104.14 154.94 270)
@@ -4934,6 +5789,16 @@
 		)
 		(uuid "53ff54d9-0635-4d7b-890d-0807cc01c352")
 	)
+	(global_label "GND"
+		(at 58.42 153.67 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1253b3d9-b4a0-4753-b467-d8d603679f9b")
+	)
 	(global_label "+5V"
 		(at 35.56 184.15 90)
 		(effects
@@ -4944,6 +5809,16 @@
 		)
 		(uuid "b3c3c902-85d6-4d08-8ff0-929c95746550")
 	)
+	(global_label "GND"
+		(at 81.28 153.67 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "26b46918-18c1-4314-b820-ab68dec082dd")
+	)
 	(global_label "+5V"
 		(at 104.14 120.65 90)
 		(effects
@@ -4953,6 +5828,16 @@
 			(justify left)
 		)
 		(uuid "89bb5e4c-d54f-4350-ab57-4b1b1fcae257")
+	)
+	(global_label "GND"
+		(at 35.56 153.67 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "52bb83a0-bcab-4fd5-984f-6fb79ac90720")
 	)
 	(global_label "T5_IN1"
 		(at 157.48 81.28 0)
@@ -5486,6 +6371,46 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 45.72) (xy 63.5 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fa46eb8-3689-46ac-a4be-8ca603f68382")
+	)
+	(wire
+		(pts
+			(xy 83.82 45.72) (xy 83.82 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15dc9340-bbed-4ac8-afc4-cd06fff5a1a4")
+	)
+	(wire
+		(pts
+			(xy 35.56 121.92) (xy 35.56 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b56b35c-03e7-496c-8758-443f2aa0217e")
+	)
+	(wire
+		(pts
+			(xy 58.42 121.92) (xy 58.42 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95decdfb-b546-4490-8d2c-d8c79ff7908f")
+	)
+	(wire
+		(pts
 			(xy 104.14 45.72) (xy 104.14 43.18)
 		)
 		(stroke
@@ -5493,6 +6418,16 @@
 			(type default)
 		)
 		(uuid "4acb4c63-44cc-4da7-8f22-c6016d37402e")
+	)
+	(wire
+		(pts
+			(xy 81.28 121.92) (xy 81.28 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d531508-c8e2-48a7-b49e-18eadd89a843")
 	)
 	(wire
 		(pts
@@ -5506,6 +6441,16 @@
 	)
 	(wire
 		(pts
+			(xy 58.42 151.13) (xy 58.42 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37598d53-1498-4568-98ba-ef3a0d0b8479")
+	)
+	(wire
+		(pts
 			(xy 35.56 186.69) (xy 35.56 184.15)
 		)
 		(stroke
@@ -5516,6 +6461,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 151.13) (xy 81.28 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "011f9be6-7e99-459a-bdf8-85789cdaeabe")
+	)
+	(wire
+		(pts
 			(xy 104.14 123.19) (xy 104.14 120.65)
 		)
 		(stroke
@@ -5523,6 +6478,16 @@
 			(type default)
 		)
 		(uuid "60fc6c53-5ffa-44a6-b99f-9b2fe21c189b")
+	)
+	(wire
+		(pts
+			(xy 35.56 151.13) (xy 35.56 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53a2f59e-8d83-4a11-b091-7e46932487c3")
 	)
 	(wire
 		(pts
@@ -6134,6 +7099,46 @@
 		)
 		(uuid "7cb23e44-360a-4019-b9a3-0af2fc01a731")
 	)
+	(label "PU_SDA"
+		(at 63.5 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c52aa814-6de2-4bef-86c5-60fea9bdc9c4")
+	)
+	(label "PU_SCL"
+		(at 83.82 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "73c422b5-55ef-4216-b162-a7d97d9620c8")
+	)
+	(label "ADDR_A1"
+		(at 35.56 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7feff274-5bf5-492e-8f90-fa07b1c8e353")
+	)
+	(label "ADDR_A2"
+		(at 58.42 134.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9930a027-4fa4-4e8b-954f-eecde14f414f")
+	)
 	(label "PU_INT"
 		(at 104.14 58.42 0)
 		(effects
@@ -6143,6 +7148,16 @@
 			(justify left bottom)
 		)
 		(uuid "83f13259-a957-4f04-b49c-c8e8c5f1f062")
+	)
+	(label "U1_A0"
+		(at 81.28 134.62 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3a3d3e1e-a2bf-4ae5-86a0-e8ff570f752a")
 	)
 	(label "U2_A0"
 		(at 104.14 139.7 90)
@@ -6173,6 +7188,26 @@
 			(justify right bottom)
 		)
 		(uuid "34b50ba4-6d92-4c8d-abc0-31c0f23856b4")
+	)
+	(label "SDA"
+		(at 63.5 77.47 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4045666c-918a-48a7-bf5b-5419a4fc184e")
+	)
+	(label "SCL"
+		(at 83.82 77.47 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3cf1d893-8d96-41c2-8dc0-ad989e042c2d")
 	)
 	(label "SCL"
 		(at 127.0 58.42 180)
@@ -6586,6 +7621,46 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 55.879999999999995) (xy 63.5 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb9ca6f8-9bad-4b83-8024-612ec55af4f3")
+	)
+	(wire
+		(pts
+			(xy 83.82 55.879999999999995) (xy 83.82 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8491a24c-1716-4956-8c67-9f89eafdb778")
+	)
+	(wire
+		(pts
+			(xy 35.56 132.08) (xy 35.56 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23636e31-0d27-4de7-83c4-6127023c68b5")
+	)
+	(wire
+		(pts
+			(xy 58.42 132.08) (xy 58.42 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4effbaff-9ca9-4744-80d4-5811383fdd5a")
+	)
+	(wire
+		(pts
 			(xy 104.14 55.879999999999995) (xy 104.14 58.42)
 		)
 		(stroke
@@ -6596,6 +7671,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 132.08) (xy 81.28 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d14d8b86-5525-4b7c-81a9-51be41a6b864")
+	)
+	(wire
+		(pts
 			(xy 104.14 142.23999999999998) (xy 104.14 139.7)
 		)
 		(stroke
@@ -6603,6 +7688,16 @@
 			(type default)
 		)
 		(uuid "6277a5b9-0bf3-45ea-8503-03bbabc80bf6")
+	)
+	(wire
+		(pts
+			(xy 58.42 143.51) (xy 58.42 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ddc7a6c-14b9-4226-b119-df4eb52762f5")
 	)
 	(wire
 		(pts
@@ -6636,6 +7731,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 143.51) (xy 81.28 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4de8fa3-cca4-4bd9-bdfc-84f3e67ac5f6")
+	)
+	(wire
+		(pts
 			(xy 104.14 130.81) (xy 104.14 139.7)
 		)
 		(stroke
@@ -6643,6 +7748,56 @@
 			(type default)
 		)
 		(uuid "6a43115b-6729-48ac-a566-ced2623a80fd")
+	)
+	(wire
+		(pts
+			(xy 63.5 67.31) (xy 63.5 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41fe77e7-4893-44ee-a8a9-e58ebf39373d")
+	)
+	(wire
+		(pts
+			(xy 63.5 74.93) (xy 63.5 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1e4b90a-2f92-497c-befc-ecdb3a0db2e2")
+	)
+	(wire
+		(pts
+			(xy 83.82 67.31) (xy 83.82 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5da1908e-8c13-433f-8a6a-412c76baae0e")
+	)
+	(wire
+		(pts
+			(xy 83.82 74.93) (xy 83.82 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b69b9f4a-d9e6-4233-87d2-456a8762666d")
+	)
+	(wire
+		(pts
+			(xy 35.56 143.51) (xy 35.56 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04cb859f-ebe4-4058-bee1-f7578803a376")
 	)
 	(wire
 		(pts
@@ -6882,351 +8037,6 @@
 			(justify left bottom)
 		)
 		(uuid "46c617a4-5542-4f27-bddf-40d877bea5d7")
-	)
-	(sheet
-		(at 50.8 48.26)
-		(size 15.24 15.24)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "003bc6bc-7127-4e50-96df-84af9a11fda4")
-		(property "Sheetname" "SDA pull-up"
-			(at 50.8 47.5488 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "pullup_jumper.kicad_sch"
-			(at 50.8 64.0934 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "LINE" passive
-			(at 50.8 55.88 180)
-			(uuid "807fc058-9f60-4851-922b-9929ce01c770")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "turnout-controller"
-				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
-					(page "18")
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 50.8 55.88) (xy 45.72 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "017e9fa5-aeb8-40a2-96d8-0fdde684d216")
-	)
-	(label "SDA"
-		(at 45.72 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2b36c8c3-ef85-4e98-ae9d-35fd08ff8712")
-	)
-	(sheet
-		(at 73.66 48.26)
-		(size 15.24 15.24)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "cead0980-2910-4880-8e8c-d599bc75bf99")
-		(property "Sheetname" "SCL pull-up"
-			(at 73.66 47.5488 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "pullup_jumper.kicad_sch"
-			(at 73.66 64.0934 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "LINE" passive
-			(at 73.66 55.88 180)
-			(uuid "a1f83cea-7753-46e0-b84e-ab5895113a08")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "turnout-controller"
-				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
-					(page "19")
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 73.66 55.88) (xy 68.58 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf9d9058-ba2d-4cef-81b8-7a0bd0d394a4")
-	)
-	(label "SCL"
-		(at 68.58 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7e095b66-80e2-4b4b-8d31-b80af39c1d31")
-	)
-	(sheet
-		(at 33.02 125.73)
-		(size 15.24 15.24)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "607d196a-6354-452b-831c-f59dbe3c04d0")
-		(property "Sheetname" "A1 strap"
-			(at 33.02 125.0188 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "addr_strap.kicad_sch"
-			(at 33.02 141.5634 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "ADDR" passive
-			(at 33.02 133.35 180)
-			(uuid "a4913bef-3761-4c18-8691-beded2ec669d")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "turnout-controller"
-				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
-					(page "20")
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 33.02 133.35) (xy 27.94 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e18373d-963b-457d-a267-366e07fcdf8e")
-	)
-	(label "ADDR_A1"
-		(at 27.94 133.35 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4e8e9d3e-ec5c-401d-82a7-81de9e52cb16")
-	)
-	(sheet
-		(at 55.88 125.73)
-		(size 15.24 15.24)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "aaeefc63-e369-4618-8cd4-6144c3cb788f")
-		(property "Sheetname" "A2 strap"
-			(at 55.88 125.0188 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "addr_strap.kicad_sch"
-			(at 55.88 141.5634 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "ADDR" passive
-			(at 55.88 133.35 180)
-			(uuid "74ef617c-3921-4fb9-93af-c43b54c6e146")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "turnout-controller"
-				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
-					(page "21")
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 55.88 133.35) (xy 50.8 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c0b5f3c1-6b88-4433-bbaf-680a8c6d8133")
-	)
-	(label "ADDR_A2"
-		(at 50.8 133.35 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1c9f8044-5b2d-4f4d-842d-810759136f81")
-	)
-	(sheet
-		(at 78.74 125.73)
-		(size 15.24 15.24)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "1812ca9f-c65d-41ce-b29f-90e716cfdfb7")
-		(property "Sheetname" "U1 A0 strap"
-			(at 78.74 125.0188 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "addr_strap.kicad_sch"
-			(at 78.74 141.5634 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-				(hide yes)
-			)
-		)
-		(pin "ADDR" passive
-			(at 78.74 133.35 180)
-			(uuid "72417113-ab45-46ff-8ca7-00d688d81972")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "turnout-controller"
-				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
-					(page "22")
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 78.74 133.35) (xy 73.66 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66799e1d-0aa1-4e47-9065-bab1f08cd183")
-	)
-	(label "U1_A0"
-		(at 73.66 133.35 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f71c6e6e-8813-4bb1-8cf2-a44a4663ce7d")
 	)
 	(sheet_instances
 		(path "/"
