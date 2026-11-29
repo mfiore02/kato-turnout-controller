@@ -13,3 +13,5 @@ fp-lib-table  text eol=lf
 *.md  text eol=lf
 *.pdf binary
 *.step binary
+*.stp binary
+*.wrl binary
