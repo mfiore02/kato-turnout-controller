@@ -8,8 +8,11 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "turnout-controller")
-		(date "2026-11-19")
+		(title "Kato Turnout Controller")
+		(date "2026-12-01")
+		(rev "A")
+		(company "Mike Fiore")
+		(comment 1 "github.com/mfiore02/kato-turnout-controller")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -690,6 +693,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C8598"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd901612-e3d0-4082-907f-27f493156156")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3688,7 +3704,7 @@
 				)
 			)
 		)
-		(property "Value" "TURNOUT 1"
+		(property "Value" "TURNOUT 7"
 			(at 1.75 9.2 0)
 			(layer "F.Fab")
 			(uuid "f29ab289-d652-48f2-955f-16caa0d1d3a5")
@@ -6671,7 +6687,7 @@
 				)
 			)
 		)
-		(property "Value" "TURNOUT 1"
+		(property "Value" "TURNOUT 8"
 			(at 1.75 9.2 0)
 			(layer "F.Fab")
 			(uuid "70136f31-26c1-44e2-a4bc-c8e7ba62dee7")
@@ -6948,7 +6964,7 @@
 				)
 			)
 		)
-		(property "Value" "TURNOUT 1"
+		(property "Value" "TURNOUT 5"
 			(at 1.75 9.2 0)
 			(layer "F.Fab")
 			(uuid "020af10b-cd46-4438-9c65-5b21d0b26bc3")
@@ -15006,7 +15022,7 @@
 				)
 			)
 		)
-		(property "Value" "TURNOUT 1"
+		(property "Value" "TURNOUT 4"
 			(at 1.75 9.2 0)
 			(layer "F.Fab")
 			(uuid "4888c2ed-e86e-4eb5-82a4-a9ebf9218ce1")
@@ -18712,6 +18728,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C2847314"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb581959-e10f-41c0-81e7-cb5af6ff4fb3")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -24560,7 +24589,7 @@
 				)
 			)
 		)
-		(property "Value" "TURNOUT 1"
+		(property "Value" "TURNOUT 2"
 			(at 1.75 9.2 0)
 			(layer "F.Fab")
 			(uuid "e466b637-34a1-461a-b3ec-0dc29f03bfc3")
@@ -26516,7 +26545,7 @@
 				)
 			)
 		)
-		(property "Value" "TURNOUT 1"
+		(property "Value" "TURNOUT 3"
 			(at 1.75 9.2 0)
 			(layer "F.Fab")
 			(uuid "ff2c4ccb-259e-459d-ac33-699489071a3a")
@@ -30593,7 +30622,7 @@
 				)
 			)
 		)
-		(property "Value" "TURNOUT 1"
+		(property "Value" "TURNOUT 6"
 			(at 1.75 9.2 0)
 			(layer "F.Fab")
 			(uuid "f20b5cc4-7136-4143-8206-d5d723358860")

@@ -4,6 +4,13 @@
 	(generator_version "10.0")
 	(uuid "479fd4fd-585b-46aa-8bd9-35dbb98cdcff")
 	(paper "A3")
+	(title_block
+		(title "Kato Turnout Controller - Turnout Drivers")
+		(date "2026-12-01")
+		(rev "A")
+		(company "Mike Fiore")
+		(comment 1 "github.com/mfiore02/kato-turnout-controller")
+	)
 	(lib_symbols
 		(symbol "Connector:Screw_Terminal_01x02"
 			(pin_names
@@ -1683,7 +1690,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "TURNOUT DRIVERS: one TB67H450FNG H-bridge per turnout (VM 4.5-44 V, 3.5 A). IN1/IN2 from U1; idle IN1 = IN2 = 0 (outputs off).\nCurrent limit: Iout(max) = VREF / 10 / R_RS. VREF = 5 V * 10k / 16.8k = 2.98 V, R_RS = 0.1 ohm -> ~3.0 A chopping limit per channel.\nOne Kato coil (~22 ohm) draws ~0.55 A at 12 V; a 4-machine Kato double crossover (~2.2 A) runs from a single channel.\nExposed pad (pin 9) to GND pour with thermal vias. Verify the HSOP-8 land pattern against Toshiba's P-HSOP8-0405 drawing before layout."
+	(text "TURNOUT DRIVERS: one TB67H450FNG H-bridge per turnout (VM 4.5-44 V, 3.5 A). IN1/IN2 from U1; idle IN1 = IN2 = 0 (outputs off).\nCurrent limit: Iout(max) = VREF / 10 / R_RS. VREF = 5 V * 10k / 16.8k = 2.98 V, R_RS = 0.1 ohm -> ~3.0 A chopping limit per channel.\nOne Kato coil (~22 ohm) draws ~0.55 A at 12 V; a 4-machine Kato double crossover (~2.2 A) runs from a single channel.\nExposed pad (pin 9) = GND: 2x2 array of 0.3 mm vias into the In1 GND plane (land pattern checked against Toshiba P-HSOP8-0405).\nVM (VCOIL) reaches each driver through one via from the In2 VCOIL bus zone under the driver row."
 		(exclude_from_sim no)
 		(at 25.4 271.78 0)
 		(effects
@@ -6221,7 +6228,7 @@
 				)
 			)
 		)
-		(property "Value" "TURNOUT 1"
+		(property "Value" "TURNOUT 2"
 			(at 138.43 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6414,7 +6421,7 @@
 				)
 			)
 		)
-		(property "Value" "TURNOUT 1"
+		(property "Value" "TURNOUT 4"
 			(at 265.43 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7110,7 +7117,7 @@
 				)
 			)
 		)
-		(property "Value" "TURNOUT 1"
+		(property "Value" "TURNOUT 8"
 			(at 265.43 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7503,7 +7510,7 @@
 				)
 			)
 		)
-		(property "Value" "TURNOUT 1"
+		(property "Value" "TURNOUT 3"
 			(at 201.93 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7696,7 +7703,7 @@
 				)
 			)
 		)
-		(property "Value" "TURNOUT 1"
+		(property "Value" "TURNOUT 5"
 			(at 74.93 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10042,7 +10049,7 @@
 				)
 			)
 		)
-		(property "Value" "TURNOUT 1"
+		(property "Value" "TURNOUT 7"
 			(at 201.93 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10346,7 +10353,7 @@
 				)
 			)
 		)
-		(property "Value" "TURNOUT 1"
+		(property "Value" "TURNOUT 6"
 			(at 138.43 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)

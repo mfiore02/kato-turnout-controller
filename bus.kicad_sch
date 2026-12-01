@@ -4,6 +4,13 @@
 	(generator_version "10.0")
 	(uuid "4cb3ace9-55fd-44e8-8275-e927a36bfd4e")
 	(paper "A3")
+	(title_block
+		(title "Kato Turnout Controller - I2C Bus & Expanders")
+		(date "2026-12-01")
+		(rev "A")
+		(company "Mike Fiore")
+		(comment 1 "github.com/mfiore02/kato-turnout-controller")
+	)
 	(lib_symbols
 		(symbol "Device:D_Schottky"
 			(pin_numbers
@@ -3321,9 +3328,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "I2C is 5V logic (MCP23017 VIH = 0.8*VDD) - NOT Qwiic/3.3V. J2/J3: 1 GND, 2 BUS_5V, 3 SDA, 4 SCL, 5 INT.\nPull-ups JP2/JP3/JP6 (SDA, SCL, INT): close on ONE device per bus (leave open when behind the hub board).\nAddress = 0x20 + A0 + 2*A1 + 4*A2. A1/A2 (JP4/JP5) are shared by U1 and U2. Defaults: U1 A0 = 0 (JP7 open), U2 A0 = 1 (JP8 open).\nPanel-less build: U2, D9, R12-R27, D5-D8 and J13 may be DNP; then JP7 picks U1 A0 freely, so up to 8 driver-only boards fit on one bus.\nI2C_INT: U2 INTA/INTB diode-ORed (D9), active low, shared by all boards. HAL(MCP23017, vpin, 16, addr, intPin) for U2 only.\nVPINs: turnout n coil = B+2(n-1) / +1. U2: BTN1-4 = GPA0-3, LED1-4 = GPA4-7, BTN5-8 = GPB0-3, LED5-8 = GPB4-7."
+	(text "I2C is 5V logic (MCP23017 VIH = 0.8*VDD) - NOT Qwiic/3.3V. J2/J3: 1 GND, 2 BUS_5V, 3 SDA, 4 SCL, 5 INT.\nPull-ups JP2/JP3/JP6 (SDA, SCL, INT): close on ONE device per bus (leave open when behind the hub board).\nAddress = 0x20 + A0 + 2*A1 + 4*A2. A1/A2 (JP4/JP5) are shared by U1 and U2. Defaults: U1 A0 = 0 (JP7 open), U2 A0 = 1 (JP8 open).\nPanel-less build: U2, D9, R12-R27, D5-D8 and J13 may be DNP; then JP7 picks U1 A0 freely, so up to 8 driver-only boards fit on one bus.\nI2C_INT: U2 INTA/INTB diode-ORed (D9), active low, shared by all boards. HAL(MCP23017, vpin, 16, addr, intPin) for U2 only.\nVPINs: turnout n coil = B+2(n-1) / +1. U2: BTN1-4 = GPA0-3, LED1-4 = GPA4-7, BTN5-8 = GPB0-3, LED5-8 = GPB4-7.\nBUS_5V (J2/J3 pin 2, J4 pin 4) is separate from this board's +5V. Closing JP1 lets the board supply BUS_5V through D11 (e.g. for a remote PCA9615);\nD11 stops the bus from back-feeding +5V, so several boards may close JP1. Leave JP1 open when the command station or hub already drives BUS_5V.\nPower all boards on a bus together (one 12 V supply): an unpowered board on a live bus is back-fed through SDA/SCL/INT and can hang the bus."
 		(exclude_from_sim no)
-		(at 20 27.94 0)
+		(at 20 34.29 0)
 		(effects
 			(font
 				(size 1.5 1.5)
@@ -7443,6 +7450,17 @@
 		)
 		(property "Description" "RJ connector, 8P8C (8 positions 8 connected)"
 			(at 248.92 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2847314"
+			(at 256.54 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

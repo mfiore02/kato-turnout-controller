@@ -4,6 +4,13 @@
 	(generator_version "10.0")
 	(uuid "c857f0f7-f68f-4378-a91d-d75143056a45")
 	(paper "A4")
+	(title_block
+		(title "Kato Turnout Controller - Panel I/O")
+		(date "2026-12-01")
+		(rev "A")
+		(company "Mike Fiore")
+		(comment 1 "github.com/mfiore02/kato-turnout-controller")
+	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_02x10_Odd_Even"
 			(pin_names
