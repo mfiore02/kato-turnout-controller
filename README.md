@@ -42,7 +42,7 @@ Designed by Mike Fiore.
 |---|---|---|---|
 | J1 | 12V IN | 5.08 mm screw terminal | marked + and − on the bottom silkscreen |
 | J2, J3 | I2C | JST-XH 5-pin | 1 GND, 2 BUS_5V, 3 SDA, 4 SCL, 5 INT |
-| J4 | I2C (DIFF) | RJ45, Amphenol 54602-908LF (not fitted) | 1/2 DSCL+/−, 3/6 DSDA+/−, 4 BUS_5V, 5 INT, 7/8 GND |
+| J4 | I2C (DIFF) | RJ45, Amphenol 54602-908LF (not fitted) | 1/2 DSCL+/−, 3/6 DSDA+/−, 4 BUS_5V, 5 INT, 7/8 GND. See [Differential I2C](#differential-i2c-option). |
 | J5–J12 | T1–T8 | 3.5 mm pluggable terminal | turnout coil pair; plug is DB2EK-3.5-2P-GN-S (LCSC C395828), order separately |
 | J13 | PANEL | 2x10 IDC header | 1, 19 +3V3; 2, 20 GND; odd pins 3–17 BTN1–8; even pins 4–18 LED1–8 |
 
@@ -62,7 +62,7 @@ All are solder jumpers, open as shipped.
 | Ref | Function | Notes |
 |---|---|---|
 | JP1 | BUS 5V LINK | Lets this board supply BUS_5V through D11 (for example to power a remote PCA9615). D11 blocks the bus from back-feeding the board, so several boards can close JP1. Leave it open if the command station or hub already supplies BUS_5V. |
-| JP2, JP3, JP6 | SDA, SCL, INT pull-ups | Close on exactly **one** device per bus. Leave open on every board behind the hub; the hub has its own pull-ups. |
+| JP2, JP3, JP6 | SDA, SCL, INT pull-ups | Close on exactly **one** device per bus. Leave open on every board behind the hub; the hub has its own pull-ups. With a differential link, SDA/SCL (JP2, JP3) need one per *segment*; see below. |
 | JP4, JP5 | Address A1, A2 | Shared by both MCP23017s on the board. Close to set the bit to 1. |
 | JP7 | U1 A0 | Open = 0, closed = 1 |
 | JP8 | U2 A0 | Open = 1, closed = 0 |
@@ -95,6 +95,23 @@ per bus. Use the hub board for more.
 - Behind the hub, the HAL address becomes `{I2CMux_n, SubBus_n, addr}`. Copy the exact path from the
   startup I2C scan.
 
+## Differential I2C option
+
+For long runs, J4 carries the bus over Cat5/6 cable as differential I2C (PCA9615, U5). It isn't
+fitted by default; to use it, fit U5, C12, J4, D12 (ESD) and the termination resistors R42–R47.
+
+- **Direction doesn't matter.** The PCA9615 is a two-way bridge, so J4 works as either the input or
+  the output. Link two boards' J4 ports (or a board and a differential hub port) and they behave as
+  one bus.
+- **Termination:** each pair gets 620 Ω bias to 5 V and to GND plus 120 Ω across it, at both ends of
+  the cable, following NXP's application circuit. A board has only one RJ45, so it is always at an
+  end: fit the termination whenever J4 is fitted.
+- **Pull-ups:** each PCA9615 splits SDA/SCL into separate segments, and every segment needs its own
+  pull-ups. Close JP2/JP3 on one device per segment. INT travels as a plain signal on pin 5, so it
+  stays one line and needs only one pull-up (JP6) for the whole bus.
+- A board can't sit between two long runs, since it has only one RJ45. Use a short JST link between
+  two boards with J4 fitted instead.
+
 ## Power and wiring rules
 
 - **12 V regulated only.** C8 is rated 16 V. Input is protected by D1 (reverse polarity) and
@@ -119,7 +136,7 @@ per bus. Use the hub board for more.
 4. In the placement preview, check each part's pin-1 marker and fix rotations as needed.
 5. Decide whether JLC fits the through-hole parts (C8 and the connectors) or you solder them.
 
-Not fitted by default: C12, J4, U5 (the differential I2C option).
+Not fitted by default: the differential I2C option (U5, C12, J4, D12, R42–R47).
 
 ## Bring-up
 

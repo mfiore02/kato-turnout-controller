@@ -6487,6 +6487,1093 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 200.66 176.53) (xy 200.66 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d34d415f-b1df-4f8a-b477-0a2e047091bd")
+	)
+	(global_label "+5V"
+		(shape bidirectional)
+		(at 200.66 173.99 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3c510590-c479-4deb-8fe4-a858d91b583b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 200.66 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 200.66 184.15) (xy 200.66 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d4c5dc7-2fd4-4563-95fe-f213ac6e68b4")
+	)
+	(label "DSCL_P"
+		(at 200.66 186.69 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d75e28fb-0b30-4d4a-9e49-a944d6363dad")
+	)
+	(wire
+		(pts
+			(xy 215.9 176.53) (xy 215.9 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "033007e0-2dd0-4427-97a7-5c34051c5d9f")
+	)
+	(label "DSCL_P"
+		(at 215.9 173.99 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b26fb46a-cf05-45aa-b280-632e72b718fe")
+	)
+	(wire
+		(pts
+			(xy 215.9 184.15) (xy 215.9 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a0ef067-6667-4d13-9745-6dc78b51877e")
+	)
+	(label "DSCL_M"
+		(at 215.9 186.69 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1f10ee50-14dc-4177-919d-69e718ceb0e7")
+	)
+	(wire
+		(pts
+			(xy 231.14 176.53) (xy 231.14 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "785859c4-0d76-43a4-b4de-84355666f8d9")
+	)
+	(label "DSCL_M"
+		(at 231.14 173.99 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2eeaea18-ad8e-4f5e-ab22-36920147e8b7")
+	)
+	(wire
+		(pts
+			(xy 231.14 184.15) (xy 231.14 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65dc73a8-ec2c-4c6a-a525-00f12ff0cd59")
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 231.14 186.69 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5cfe9f7b-4c3c-4846-a182-ac99e0bc0cfa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 251.46 176.53) (xy 251.46 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af610bb8-8094-4826-80dc-9bddff80102e")
+	)
+	(global_label "+5V"
+		(shape bidirectional)
+		(at 251.46 173.99 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "81c08584-5c10-447c-9dc0-c2f477cd5cb9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 251.46 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 251.46 184.15) (xy 251.46 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f7be5a5-fe3a-41a6-98a9-39d6fde93c18")
+	)
+	(label "DSDA_P"
+		(at 251.46 186.69 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2af1ee7f-fff6-4f5a-bf99-48fed93384a8")
+	)
+	(wire
+		(pts
+			(xy 266.7 176.53) (xy 266.7 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcf5f943-6edc-45b8-bf60-73291e3be956")
+	)
+	(label "DSDA_P"
+		(at 266.7 173.99 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3e7f1fc-e9ad-4bec-bded-7dd291d95867")
+	)
+	(wire
+		(pts
+			(xy 266.7 184.15) (xy 266.7 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f51e2dfc-2c96-4aa9-850d-54ba13d32bbd")
+	)
+	(label "DSDA_M"
+		(at 266.7 186.69 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "69220b66-a93b-4333-86c4-751b245d81bb")
+	)
+	(wire
+		(pts
+			(xy 281.94 176.53) (xy 281.94 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41c78c22-1813-4ad0-8ae4-e6ea7f1c1fba")
+	)
+	(label "DSDA_M"
+		(at 281.94 173.99 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0922e20c-5eda-4755-bd9e-16c415d792d7")
+	)
+	(wire
+		(pts
+			(xy 281.94 184.15) (xy 281.94 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51d169f2-32aa-42c5-8ce9-f7095a812cd4")
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 281.94 186.69 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "12c4a1f3-f960-4af2-b377-da602eba20e5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 281.94 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 302.26 177.8) (xy 299.72 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9abd0f1-9f5d-4e3e-bfc5-e6f83ee83150")
+	)
+	(label "DSCL_P"
+		(at 299.72 177.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "603ceb1b-f328-4972-9df8-76d51c77f78d")
+	)
+	(wire
+		(pts
+			(xy 302.26 182.88) (xy 299.72 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f38fe6ee-658d-4d6e-a862-76ab50625e32")
+	)
+	(label "DSCL_M"
+		(at 299.72 182.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "44d3aae9-3257-479a-9432-7f253368acaa")
+	)
+	(wire
+		(pts
+			(xy 327.66 177.8) (xy 330.2 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4061ffb-1596-4c0c-a0ec-d85db86336e3")
+	)
+	(label "DSDA_P"
+		(at 330.2 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "469fdbbd-8787-483a-88df-aa51bb04699e")
+	)
+	(wire
+		(pts
+			(xy 327.66 182.88) (xy 330.2 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d379b9a-9a73-4eb2-91f1-20fef1dc0de0")
+	)
+	(label "DSDA_M"
+		(at 330.2 182.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d61b3ca5-c53d-4a52-be3a-542e12289a4c")
+	)
+	(wire
+		(pts
+			(xy 314.96 167.64) (xy 314.96 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab46bfea-caf9-4783-a3d1-748de46f1b55")
+	)
+	(global_label "+5V"
+		(shape bidirectional)
+		(at 314.96 165.1 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ce70a69f-907d-4885-8dfe-401b38d6454e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 314.96 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 314.96 193.04) (xy 314.96 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c87042be-7a25-4818-9794-2c4879af5629")
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 314.96 195.58 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f827db45-06a3-43ef-ab68-f4dc0a8bd3a4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 314.96 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(text "dI2C option (J4/U5/C12 not fitted by default). Fit R42-R47 and D12 together with U5 and J4.\nTermination per NXP PCA9615: 620R (~600R) bias to VDD(B) and GND plus 120R across each pair, at both ends of a cable.\nWith one RJ45 per board every board is an end, so always fit the termination; leave it off only on a mid-point of a multi-drop cable.\nEach PCA9615 starts a new single-ended segment: close JP2/JP3 (SDA/SCL pull-ups) on one device per segment. INT is not bridged; one pull-up per bus."
+		(exclude_from_sim no)
+		(at 195.58 210.82 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "e4ccad90-602f-4815-9ee1-f4467b989478")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 200.66 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "3b148627-e988-44fa-885c-2cc4f943b748")
+		(property "Reference" "R42"
+			(at 204.47 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "620R (DNP)"
+			(at 204.47 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 200.66 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 200.66 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23220"
+			(at 200.66 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ae0b367-5f39-4092-bfb4-15f218158bd3")
+		)
+		(pin "2"
+			(uuid "79a5e94d-4636-410b-84d7-315e870b9bc9")
+		)
+		(instances
+			(project "turnout-controller"
+				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
+					(reference "R42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 215.9 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "e6682d92-5fea-42ba-96d2-29fdc9aac5e3")
+		(property "Reference" "R43"
+			(at 219.71 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "120R (DNP)"
+			(at 219.71 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 215.9 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 215.9 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22787"
+			(at 215.9 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dcdffdc8-d5d3-466d-84a1-16d5f384ef40")
+		)
+		(pin "2"
+			(uuid "47598418-3c08-48d8-8903-22396f474da3")
+		)
+		(instances
+			(project "turnout-controller"
+				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
+					(reference "R43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 231.14 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "1e25f7ca-e1a2-4d60-a44f-8dc766b9a7fe")
+		(property "Reference" "R44"
+			(at 234.95 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "620R (DNP)"
+			(at 234.95 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 231.14 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 231.14 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23220"
+			(at 231.14 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "719fb93d-10be-488c-9ea2-3bf82b8356b2")
+		)
+		(pin "2"
+			(uuid "91c59599-b733-42b5-b2b0-d3544a47ad9c")
+		)
+		(instances
+			(project "turnout-controller"
+				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
+					(reference "R44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 251.46 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "6d53ab81-5c5a-47ec-9476-6bccd1df41bb")
+		(property "Reference" "R45"
+			(at 255.27 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "620R (DNP)"
+			(at 255.27 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 251.46 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 251.46 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23220"
+			(at 251.46 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "696428da-a2a9-4eda-9058-d870a6773bd5")
+		)
+		(pin "2"
+			(uuid "6e8f4673-253d-43f6-9060-ea0b25fd32d7")
+		)
+		(instances
+			(project "turnout-controller"
+				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
+					(reference "R45")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 266.7 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "c7d04202-49e8-4ca5-8fcc-9761c0cb1aec")
+		(property "Reference" "R46"
+			(at 270.51 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "120R (DNP)"
+			(at 270.51 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 266.7 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 266.7 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22787"
+			(at 266.7 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8e3e07cb-400c-45d6-b0f2-8975353e8e1d")
+		)
+		(pin "2"
+			(uuid "ddc9e471-f63c-4d57-80c7-fac85de7763c")
+		)
+		(instances
+			(project "turnout-controller"
+				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
+					(reference "R46")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 281.94 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "ae6604b5-390f-4bce-bdd5-606a080ef87e")
+		(property "Reference" "R47"
+			(at 285.75 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "620R (DNP)"
+			(at 285.75 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 281.94 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 281.94 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 281.94 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23220"
+			(at 281.94 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "08103439-e36a-4bb8-8c1a-43bef267e96c")
+		)
+		(pin "2"
+			(uuid "86c91567-1027-4dff-a504-91a30566e0fb")
+		)
+		(instances
+			(project "turnout-controller"
+				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
+					(reference "R47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_Protection:SRV05-4")
+		(at 314.96 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "d97ac89b-653f-4c7b-b0d3-e6fdbee97c97")
+		(property "Reference" "D12"
+			(at 323.85 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SRV05-4 (DNP)"
+			(at 323.85 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 314.96 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 314.96 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ESD protection for the dI2C pairs on J4"
+			(at 314.96 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C13612"
+			(at 314.96 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22550276-1093-49ee-bab4-9dcc42291cd3")
+		)
+		(pin "2"
+			(uuid "dd817cee-ca7a-46a3-81e7-5c938aee35a5")
+		)
+		(pin "3"
+			(uuid "7eabc1f9-4737-4996-a23e-794c480bb37c")
+		)
+		(pin "4"
+			(uuid "d0948b31-eb32-4878-b893-b62a24b6e4b4")
+		)
+		(pin "5"
+			(uuid "ff68f3cc-1ae5-463f-b0a9-29d56c0e7930")
+		)
+		(pin "6"
+			(uuid "758a1fd6-fbca-4d58-b4c7-550a61a0eaf5")
+		)
+		(instances
+			(project "turnout-controller"
+				(path "/e022f094-4303-475e-a535-6535dfe7fd21/a9e57e60-1ffe-4b18-a825-03c117dd818c"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Power_Protection:SRV05-4")
 		(at 139.7 152.4 0)
