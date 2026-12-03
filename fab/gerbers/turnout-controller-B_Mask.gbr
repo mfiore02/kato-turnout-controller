@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.5*%
-%TF.CreationDate,2026-12-01T09:43:39-08:00*%
-%TF.ProjectId,turnout-controller,7475726e-6f75-4742-9d63-6f6e74726f6c,rev?*%
+%TF.CreationDate,2026-12-02T19:27:09-08:00*%
+%TF.ProjectId,turnout-controller,7475726e-6f75-4742-9d63-6f6e74726f6c,A*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Soldermask,Bot*%
 %TF.FilePolarity,Negative*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.5) date 2026-12-01 09:43:39*
+G04 Created by KiCad (PCBNEW 10.0.5) date 2026-12-02 19:27:09*
 %MOMM*%
 %LPD*%
 G01*
@@ -45,15 +45,6 @@ G04 Aperture macros list end*
 %ADD23C,2.400000*%
 G04 APERTURE END LIST*
 D10*
-%TO.C,MH1*%
-X54000000Y-112500000D03*
-%TD*%
-%TO.C,MH2*%
-X146000000Y-112500000D03*
-%TD*%
-%TO.C,MH3*%
-X54000000Y-176000000D03*
-%TD*%
 %TO.C,MH4*%
 X146000000Y-176000000D03*
 %TD*%
@@ -62,6 +53,10 @@ D11*
 X128947143Y-107182500D03*
 D12*
 X125447143Y-107182500D03*
+%TD*%
+D10*
+%TO.C,MH2*%
+X146000000Y-112500000D03*
 %TD*%
 D13*
 %TO.C,J13*%
@@ -98,6 +93,10 @@ D11*
 X107161429Y-107182500D03*
 D12*
 X103661429Y-107182500D03*
+%TD*%
+D10*
+%TO.C,MH1*%
+X54000000Y-112500000D03*
 %TD*%
 D15*
 %TO.C,J2*%
@@ -140,6 +139,10 @@ D11*
 X63695000Y-107182500D03*
 D12*
 X60195000Y-107182500D03*
+%TD*%
+D10*
+%TO.C,MH3*%
+X54000000Y-176000000D03*
 %TD*%
 D11*
 %TO.C,J6*%
