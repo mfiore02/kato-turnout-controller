@@ -135,7 +135,8 @@ Cat5/6 cable: board or hub channel → JST → adapter → Cat5/6 → adapter �
   segment. INT is not a differential signal: it passes straight through on RJ45 pin 5, so the whole
   chain keeps one INT pull-up.
 - RJ45 pinout: 1/2 DSCL+/−, 3/6 DSDA+/−, 4 cable 5 V (only if JP3 closed), 5 INT, 7/8 GND.
-- The PCA9615 (LCSC C2652385) is an extended part at JLC.
+- Use the **PCA9615DPZ**. The older PCA9615DPJ ordering code is obsolete; the DPZ is the same chip and
+  package. It isn't stocked at LCSC, so buy it from DigiKey/Mouser and hand-solder it (or consign it to JLC).
 
 ## Power and wiring rules
 
@@ -159,7 +160,9 @@ Cat5/6 cable: board or hub channel → JST → adapter → Cat5/6 → adapter �
 3. For assembly (top side), upload `controller/fab/turnout-controller_BOM_JLC.csv` and
    `controller/fab/turnout-controller_CPL_JLC.csv`.
 4. In the placement preview, check each part's pin-1 marker and fix rotations as needed.
-5. Decide whether JLC fits the through-hole parts (C8 and the connectors) or you solder them.
+5. The JLC BOM/CPL cover the SMD parts only. Through-hole parts (C8, J1–J3, J5–J13) are soldered by hand:
+   order them from LCSC with `controller/fab/turnout-controller_BOM_THT.csv`, which also lists the 8 J5–J12 mating plugs.
+6. Choose the standard build time; the faster option added about $66 to a 10-board order.
 
 ## Bring-up
 

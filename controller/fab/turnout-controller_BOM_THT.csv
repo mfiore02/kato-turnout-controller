@@ -1,0 +1,7 @@
+LCSC Part Number,Quantity,Designator,Description,Footprint
+C240406,1,C8,10000uF 16V,CP_Radial_D16.0mm_P7.50mm
+C474881,1,J1,12V IN,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+C157991,2,"J2,J3",I2C IN (5V),JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical
+C395830,8,"J5,J6,J7,J8,J9,J10,J11,J12",TURNOUT terminal header,"PhoenixContact_MC_1,5_2-G-3.5_1x02_P3.50mm_Horizontal"
+C492444,1,J13,PANEL,IDC-Header_2x10_P2.54mm_Vertical
+C395828,8,(plugs for J5-J12),Mating pluggable terminal plug DB2EK-3.5-2P-GN-S,not on board

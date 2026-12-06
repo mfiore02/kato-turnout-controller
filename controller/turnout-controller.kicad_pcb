@@ -174,7 +174,7 @@
 				)
 			)
 		)
-		(property "Value" "GRN PWR"
+		(property "Value" "YG PWR"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "dd0ff77a-5b0d-42d4-974a-e596a3a2ca45")
@@ -207,7 +207,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C192316"
+		(property "LCSC" "C2289"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -11519,7 +11519,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C347376"
+		(property "LCSC" "C5446"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15372,7 +15372,7 @@
 				)
 			)
 		)
-		(property "Value" "YEL COIL"
+		(property "Value" "RED COIL"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "b9662e67-77a8-464e-b2dd-c039d532c43e")
@@ -15405,7 +15405,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C192668"
+		(property "LCSC" "C2286"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")

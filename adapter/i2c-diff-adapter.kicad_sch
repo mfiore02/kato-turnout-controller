@@ -3786,7 +3786,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "PCA9615DP"
+		(property "Value" "PCA9615DPZ"
 			(at 104.14 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3830,7 +3830,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2652385"
+		(property "MPN" "PCA9615DPZ"
 			(at 101.6 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5466,7 +5466,7 @@
 				)
 			)
 		)
-		(property "Value" "GRN PWR"
+		(property "Value" "YG PWR"
 			(at 96.52 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5509,7 +5509,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C192316"
+		(property "LCSC" "C2289"
 			(at 96.52 149.86 0)
 			(hide yes)
 			(show_name no)
