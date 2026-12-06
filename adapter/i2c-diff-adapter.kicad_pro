@@ -69,111 +69,8 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [
-        {
-          "gap": 0.0,
-          "via_gap": 0.0,
-          "width": 0.0
-        }
-      ],
-      "drc_exclusions": [
-        [
-          "lib_footprint_issues|146000000|112500000|4306c16d-db52-4a64-a51b-321a449b1e80|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_issues|146000000|176000000|27940494-af7b-4b13-8bf8-6369cfe06d32|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_issues|54000000|112500000|8027e263-6b2d-4e52-b247-40f959e9c8dc|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "lib_footprint_issues|54000000|176000000|cfa03607-d8a0-4a8b-a6b1-9aebcc1bac6d|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "silk_edge_clearance|101101429|100000000|23037f3b-a19a-494f-aad7-86271d16e6fc|c7bd6426-d210-430b-8e6c-1a0ac871cbab",
-          ""
-        ],
-        [
-          "silk_edge_clearance|109721429|100000000|23037f3b-a19a-494f-aad7-86271d16e6fc|88542753-8920-44ad-8c6b-92beabe2200f",
-          ""
-        ],
-        [
-          "silk_edge_clearance|111994286|100000000|23037f3b-a19a-494f-aad7-86271d16e6fc|949641a3-f1a0-460f-a88d-98fa0680b2f7",
-          ""
-        ],
-        [
-          "silk_edge_clearance|120614286|100000000|23037f3b-a19a-494f-aad7-86271d16e6fc|9fbd0bc9-8980-44b9-b64d-db19b31ef850",
-          ""
-        ],
-        [
-          "silk_edge_clearance|122887143|100000000|23037f3b-a19a-494f-aad7-86271d16e6fc|aaae952e-4fdf-4f4f-8b4c-01d9e2fdf15b",
-          ""
-        ],
-        [
-          "silk_edge_clearance|131507143|100000000|23037f3b-a19a-494f-aad7-86271d16e6fc|ae74a8fc-7d67-4a79-bc4e-d3db6d897be1",
-          ""
-        ],
-        [
-          "silk_edge_clearance|133780000|100000000|23037f3b-a19a-494f-aad7-86271d16e6fc|f8a5c00d-3548-4369-ad19-750769a730a1",
-          ""
-        ],
-        [
-          "silk_edge_clearance|142400000|100000000|23037f3b-a19a-494f-aad7-86271d16e6fc|59f96c67-13c8-452b-843f-eebe84139fae",
-          ""
-        ],
-        [
-          "silk_edge_clearance|150000000|158760000|23037f3b-a19a-494f-aad7-86271d16e6fc|8b8e5e57-a937-41d4-b93d-376cb6a2dc62",
-          ""
-        ],
-        [
-          "silk_edge_clearance|150000000|169160000|23037f3b-a19a-494f-aad7-86271d16e6fc|4c6e6d90-55bd-440a-b146-fcc8a636b6f1",
-          ""
-        ],
-        [
-          "silk_edge_clearance|57635000|100000000|23037f3b-a19a-494f-aad7-86271d16e6fc|6f035e82-0087-4588-a564-9568435e4cfb",
-          ""
-        ],
-        [
-          "silk_edge_clearance|63152500|180000000|23037f3b-a19a-494f-aad7-86271d16e6fc|d5e2654c-8fc1-44f0-b6c4-a97b57db680e",
-          ""
-        ],
-        [
-          "silk_edge_clearance|66255000|100000000|23037f3b-a19a-494f-aad7-86271d16e6fc|d177d273-5e26-4359-b7c5-1032a0e714a7",
-          ""
-        ],
-        [
-          "silk_edge_clearance|68422857|100000000|23037f3b-a19a-494f-aad7-86271d16e6fc|5cf8e4a0-f639-4124-92cd-eafd8eb6e36e",
-          ""
-        ],
-        [
-          "silk_edge_clearance|77042857|100000000|23037f3b-a19a-494f-aad7-86271d16e6fc|22a27922-54ce-49ec-8698-71b79e92ad1e",
-          ""
-        ],
-        [
-          "silk_edge_clearance|78672500|180000000|23037f3b-a19a-494f-aad7-86271d16e6fc|c7cde6c4-10d0-4c7d-91b2-365a95591c99",
-          ""
-        ],
-        [
-          "silk_edge_clearance|79315714|100000000|23037f3b-a19a-494f-aad7-86271d16e6fc|fac61174-a50b-402f-9b10-234506733a00",
-          ""
-        ],
-        [
-          "silk_edge_clearance|87935714|100000000|23037f3b-a19a-494f-aad7-86271d16e6fc|bb176665-3bd9-4149-987b-3b4c782390c0",
-          ""
-        ],
-        [
-          "silk_edge_clearance|90208571|100000000|23037f3b-a19a-494f-aad7-86271d16e6fc|2d3bdd61-2eec-4b0a-8449-55ffbe1a9d19",
-          ""
-        ],
-        [
-          "silk_edge_clearance|98828571|100000000|23037f3b-a19a-494f-aad7-86271d16e6fc|338215e6-78b1-4d8a-8aa8-c7ff86fed91d",
-          ""
-        ]
-      ],
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -243,7 +140,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.2,
+        "min_clearance": 0.0,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
@@ -256,7 +153,7 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.15,
+        "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
@@ -306,15 +203,7 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [
-        0.0,
-        0.25,
-        0.3,
-        0.35,
-        0.4,
-        0.5,
-        0.8
-      ],
+      "track_widths": [],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -341,12 +230,7 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [
-        {
-          "diameter": 0.0,
-          "drill": 0.0
-        }
-      ],
+      "via_dimensions": [],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -356,13 +240,12 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "A"
     },
     "layer_pairs": [],
     "layer_presets": [],
     "viewports": []
   },
-  "boards": [],
   "component_class_settings": {
     "assignments": [],
     "meta": {
@@ -604,7 +487,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "turnout-controller.kicad_pro",
+    "filename": "i2c-diff-adapter.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -627,44 +510,6 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
-      },
-      {
-        "bus_width": 12,
-        "clearance": 0.25,
-        "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "Power",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.8,
-        "tuning_profile": "",
-        "via_diameter": 0.6,
-        "via_drill": 0.3,
-        "wire_width": 6
-      },
-      {
-        "bus_width": 12,
-        "clearance": 0.2,
-        "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
-        "line_style": 0,
-        "microvia_diameter": 0.3,
-        "microvia_drill": 0.1,
-        "name": "Rails",
-        "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
-        "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.5,
-        "tuning_profile": "",
-        "via_diameter": 0.6,
-        "via_drill": 0.3,
-        "wire_width": 6
       }
     ],
     "meta": {
@@ -672,46 +517,13 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": [
-      {
-        "netclass": "Power",
-        "pattern": "/Power/VIN_RAW"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "/Power/\\+12V"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "VCOIL"
-      },
-      {
-        "netclass": "Power",
-        "pattern": "/Power/BUCK_SW"
-      },
-      {
-        "netclass": "Rails",
-        "pattern": "\\+5V"
-      },
-      {
-        "netclass": "Rails",
-        "pattern": "\\+3V3"
-      },
-      {
-        "netclass": "Rails",
-        "pattern": "GND"
-      },
-      {
-        "netclass": "Rails",
-        "pattern": "/I2C Bus & Expanders/BUS_5V"
-      }
-    ]
+    "netclass_patterns": []
   },
   "pcbnew": {
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "fab/gerbers/",
+      "plot": "",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -843,34 +655,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "turnout-controller.kicad_sch",
-        "name": "turnout-controller",
-        "uuid": "e022f094-4303-475e-a535-6535dfe7fd21"
+        "filename": "turnout-hub.kicad_sch",
+        "name": "turnout-hub",
+        "uuid": "264e0694-90a5-4f11-93b8-cbc9aacfbb89"
       }
     ],
-    "used_designators": "C15-28,R32-38,J6-12,U7-13",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
     [
-      "e022f094-4303-475e-a535-6535dfe7fd21",
-      "turnout-controller"
-    ],
-    [
-      "8ae165df-f9fa-4dbc-8d43-cf004c393de6",
-      "Power"
-    ],
-    [
-      "a9e57e60-1ffe-4b18-a825-03c117dd818c",
-      "I2C Bus & Expanders"
-    ],
-    [
-      "78de7d74-f6fa-4b34-938f-9e5c9464570a",
-      "Turnout Drivers"
-    ],
-    [
-      "98d62b32-a406-411f-b500-ab9d16f96841",
-      "Panel I/O"
+      "b4aff91a-5e26-4549-894c-1f857b48541f",
+      "i2c-diff-adapter"
     ]
   ],
   "text_variables": {},

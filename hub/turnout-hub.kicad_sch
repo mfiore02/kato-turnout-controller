@@ -4,6 +4,13 @@
 	(generator_version "10.0")
 	(uuid "264e0694-90a5-4f11-93b8-cbc9aacfbb89")
 	(paper "A3")
+	(title_block
+		(title "Kato Turnout Hub")
+		(date "2026-12-05")
+		(rev "A")
+		(company "Mike Fiore")
+		(comment 1 "github.com/mfiore02/kato-turnout-controller")
+	)
 	(lib_symbols
 		(symbol "Connector:Screw_Terminal_01x02"
 			(pin_names

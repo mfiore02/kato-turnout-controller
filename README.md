@@ -7,33 +7,58 @@ An I2C turnout controller for Kato Unitrack turnouts (single-coil, polarity-reve
 - Optional control panel I/O: 8 momentary buttons + 8 bicolor LED pairs on a 2x10 IDC header
   (second MCP23017)
 - One shared, diode-ORed interrupt line for button events, so the command station doesn't poll
-- 5 V I2C bus on 5-pin JST-XH, daisy-chained between boards; optional PCA9615 differential I2C
-  on an RJ45 for long runs (not fitted by default)
-- `hub/`: TCA9548A hub board for layouts needing more than one bus (more than 32 turnouts with
-  panels, or 64 without)
+- 5 V I2C bus on 5-pin JST-XH, daisy-chained between boards
+
+Three boards live in this repo:
+
+| Board | Folder | Purpose |
+|---|---|---|
+| Turnout controller | `controller/` | 8 turnout drivers + optional panel I/O |
+| Hub | `hub/` | TCA9548A splitter for layouts needing more than one bus (more than 32 turnouts with panels, or 64 without) |
+| Differential I2C adapter | `adapter/` | Small PCA9615 board: JST-XH ↔ RJ45, one at each end of a long Cat5/6 run |
 
 Designed by Mike Fiore.
 
 ## Status
 
-**Rev A (2026-12-01): design complete, not yet built or tested.**
+**Rev A: design complete and ready to order, not yet built or tested.**
 
 | Item | State |
 |---|---|
 | Controller schematic | Done, ERC clean |
 | Controller PCB | Done, DRC clean |
-| Fab outputs | Gerbers, drill, JLC BOM and CPL in `fab/` |
+| Controller fab outputs | Gerbers, drill, JLC BOM and CPL in `controller/fab/` |
 | Hub schematic and BOM | Done, ERC clean |
-| Hub PCB | Not laid out yet |
+| Hub PCB | Parts imported and grouped; not laid out yet |
+| Adapter schematic and BOM | Done, ERC clean |
+| Adapter PCB | Not started |
 
-## Board
+### Design review changes (done)
 
-- 100 × 80 mm, 4 layers, 1.6 mm, JLCPCB stackup **JLC04161H-7628**, HASL lead-free
+Coil-current path fixes, from a design review. The peak pulse current (up to ~3 A for ~25 ms) flows
+C8 → VCOIL → driver → coil → sense resistor → GND → C8, not through J1/D1 (R4 limits the input
+path to ~120 mA, so D1, an SS34 rated 3 A, has ample margin). Aim for one via per amp:
+
+- [x] Remove the old differential parts (U5, C12, J4, D12, R42–R47) from the board: Update PCB from
+      Schematic with "delete footprints with no symbol" ticked, then delete their leftover tracks.
+      The differential option moved to the separate adapter board.
+- [x] Extend the In2 VCOIL zone down to C8 so its + pin (through-hole) connects directly, replacing
+      the single 0.3 mm via and 0.8 mm top trace that every pulse now passes through
+- [x] 3 vias from each driver's VM pin to the VCOIL zone; wider output traces to J5–J12
+- [x] Sense resistor ground: tied straight to each driver's exposed pad (4 vias into the GND plane),
+      which also gives the driver a local sense reference. The pin 7 trace stays 0.2 mm, so the
+      current limit is ~2.8 A as built (worst load ~2.2 A).
+- [x] Refill zones, DRC, regenerate gerbers/drill and the upload zip
+
+## Controller board
+
+- 100 × 70 mm, 4 layers, 1.6 mm, JLCPCB stackup **JLC04161H-7628**, HASL lead-free
 - Layers: top (parts and signals), In1 (solid GND plane), In2 (+5V plane, with a VCOIL bus zone
   under the driver row), bottom (signals)
 - All parts on the top side
-- Four M3 mounting holes (3.5 mm, unplated) at (4, 4), (96, 4), (4, 67.5) and (96, 67.5) mm,
-  measured from the bottom-left corner. They are not a symmetric rectangle; measure from the board.
+- Three M3 mounting holes (3.5 mm, unplated) at (4, 4), (96, 4) and (4, 57.5) mm, measured from the
+  bottom-left corner. There's no top-right hole (T8's coil-supply vias are there), so support the
+  board behind J12 when plugging in T8.
 - Bottom silkscreen labels every connector and pin; a QR code on top links to this repo
 
 ## Connectors
@@ -42,7 +67,6 @@ Designed by Mike Fiore.
 |---|---|---|---|
 | J1 | 12V IN | 5.08 mm screw terminal | marked + and − on the bottom silkscreen |
 | J2, J3 | I2C | JST-XH 5-pin | 1 GND, 2 BUS_5V, 3 SDA, 4 SCL, 5 INT |
-| J4 | I2C (DIFF) | RJ45, Amphenol 54602-908LF (not fitted) | 1/2 DSCL+/−, 3/6 DSDA+/−, 4 BUS_5V, 5 INT, 7/8 GND. See [Differential I2C](#differential-i2c-option). |
 | J5–J12 | T1–T8 | 3.5 mm pluggable terminal | turnout coil pair; plug is DB2EK-3.5-2P-GN-S (LCSC C395828), order separately |
 | J13 | PANEL | 2x10 IDC header | 1, 19 +3V3; 2, 20 GND; odd pins 3–17 BTN1–8; even pins 4–18 LED1–8 |
 
@@ -61,8 +85,8 @@ All are solder jumpers, open as shipped.
 
 | Ref | Function | Notes |
 |---|---|---|
-| JP1 | BUS 5V LINK | Lets this board supply BUS_5V through D11 (for example to power a remote PCA9615). D11 blocks the bus from back-feeding the board, so several boards can close JP1. Leave it open if the command station or hub already supplies BUS_5V. |
-| JP2, JP3, JP6 | SDA, SCL, INT pull-ups | Close on exactly **one** device per bus. Leave open on every board behind the hub; the hub has its own pull-ups. With a differential link, SDA/SCL (JP2, JP3) need one per *segment*; see below. |
+| JP1 | BUS 5V LINK | Lets this board supply BUS_5V through D11, for example to power a differential I2C adapter plugged into J2/J3. D11 blocks the bus from back-feeding the board, so several boards can close JP1. Leave it open if the command station or hub already supplies BUS_5V. |
+| JP2, JP3, JP6 | SDA, SCL, INT pull-ups | Close on exactly **one** device per bus. Leave open on every board behind the hub; the hub has its own pull-ups. With differential adapters, SDA/SCL (JP2, JP3) need one per *segment*; see below. |
 | JP4, JP5 | Address A1, A2 | Shared by both MCP23017s on the board. Close to set the bit to 1. |
 | JP7 | U1 A0 | Open = 0, closed = 1 |
 | JP8 | U2 A0 | Open = 1, closed = 0 |
@@ -95,22 +119,23 @@ per bus. Use the hub board for more.
 - Behind the hub, the HAL address becomes `{I2CMux_n, SubBus_n, addr}`. Copy the exact path from the
   startup I2C scan.
 
-## Differential I2C option
+## Differential I2C (long runs)
 
-For long runs, J4 carries the bus over Cat5/6 cable as differential I2C (PCA9615, U5). It isn't
-fitted by default; to use it, fit U5, C12, J4, D12 (ESD) and the termination resistors R42–R47.
+For long runs, use the differential I2C adapter (`adapter/`), one at each end of a straight-through
+Cat5/6 cable: board or hub channel → JST → adapter → Cat5/6 → adapter → JST → board.
 
-- **Direction doesn't matter.** The PCA9615 is a two-way bridge, so J4 works as either the input or
-  the output. Link two boards' J4 ports (or a board and a differential hub port) and they behave as
-  one bus.
-- **Termination:** each pair gets 620 Ω bias to 5 V and to GND plus 120 Ω across it, at both ends of
-  the cable, following NXP's application circuit. A board has only one RJ45, so it is always at an
-  end: fit the termination whenever J4 is fitted.
-- **Pull-ups:** each PCA9615 splits SDA/SCL into separate segments, and every segment needs its own
-  pull-ups. Close JP2/JP3 on one device per segment. INT travels as a plain signal on pin 5, so it
-  stays one line and needs only one pull-up (JP6) for the whole bus.
-- A board can't sit between two long runs, since it has only one RJ45. Use a short JST link between
-  two boards with J4 fitted instead.
+- **Same board at both ends.** The PCA9615 is a two-way bridge, so there's no input or output side.
+- **Power:** each adapter runs from the 5 V on its own JST connector (pin 2), so each end is powered
+  locally. At the hub, close JP7 to put 5 V on the channel connectors; at a turnout controller, close
+  JP1. The adapter's JP3 can instead send 5 V over the cable (RJ45 pin 4) if one end has none.
+- **Termination** (620 Ω bias to 5 V and GND, 120 Ω across each pair, per NXP) is always fitted, since
+  an adapter is always at one end of the cable.
+- **Pull-ups:** each adapter splits SDA/SCL into separate segments, and every segment needs pull-ups on
+  exactly one device. The adapter has its own (JP1/JP2), or close JP2/JP3 on one board in that
+  segment. INT is not a differential signal: it passes straight through on RJ45 pin 5, so the whole
+  chain keeps one INT pull-up.
+- RJ45 pinout: 1/2 DSCL+/−, 3/6 DSDA+/−, 4 cable 5 V (only if JP3 closed), 5 INT, 7/8 GND.
+- The PCA9615 (LCSC C2652385) is an extended part at JLC.
 
 ## Power and wiring rules
 
@@ -129,14 +154,12 @@ fitted by default; to use it, fit U5, C12, J4, D12 (ESD) and the termination res
 
 ## Ordering (JLCPCB)
 
-1. Upload `fab/turnout-controller_gerbers.zip`.
+1. Upload `controller/fab/turnout-controller_gerbers.zip`.
 2. Choose 4 layers, 1.6 mm, stackup JLC04161H-7628.
-3. For assembly (top side), upload `fab/turnout-controller_BOM_JLC.csv` and
-   `fab/turnout-controller_CPL_JLC.csv`.
+3. For assembly (top side), upload `controller/fab/turnout-controller_BOM_JLC.csv` and
+   `controller/fab/turnout-controller_CPL_JLC.csv`.
 4. In the placement preview, check each part's pin-1 marker and fix rotations as needed.
 5. Decide whether JLC fits the through-hole parts (C8 and the connectors) or you solder them.
-
-Not fitted by default: the differential I2C option (U5, C12, J4, D12, R42–R47).
 
 ## Bring-up
 
@@ -147,10 +170,7 @@ Not fitted by default: the differential I2C option (U5, C12, J4, D12, R42–R47)
 
 | Path | Contents |
 |---|---|
-| `turnout-controller.kicad_*`, `*.kicad_sch` | Controller project (KiCad 10): root sheet plus Power, Turnout Drivers, I2C Bus & Expanders, Panel I/O |
-| `turnout-controller-schematic.pdf` | Controller schematic, all sheets |
-| `turnout.kicad_sym`, `sym-lib-table` | Project symbol library |
-| `3d/` | STEP model for the RJ45 (J4) |
-| `bom/` | Full BOMs with LCSC numbers, including not-fitted parts and mating plugs |
-| `fab/` | Rev A fabrication outputs: gerbers and drill, zipped upload, JLC BOM and CPL |
-| `hub/` | TCA9548A hub board: schematic, PDF, empty PCB |
+| `controller/` | Turnout controller project (KiCad 10): root sheet plus Power, Turnout Drivers, I2C Bus & Expanders, Panel I/O; project symbol library (`turnout.kicad_sym`); full BOM; schematic PDF |
+| `controller/fab/` | Fabrication outputs: gerbers and drill, zipped upload, JLC BOM and CPL |
+| `hub/` | TCA9548A hub project, BOM and schematic PDF |
+| `adapter/` | Differential I2C adapter project, BOM, schematic PDF, and the RJ45 STEP model (`3d/`) |

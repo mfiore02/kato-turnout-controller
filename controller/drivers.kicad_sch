@@ -1690,7 +1690,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "TURNOUT DRIVERS: one TB67H450FNG H-bridge per turnout (VM 4.5-44 V, 3.5 A). IN1/IN2 from U1; idle IN1 = IN2 = 0 (outputs off).\nCurrent limit: Iout(max) = VREF / 10 / R_RS. VREF = 5 V * 10k / 16.8k = 2.98 V, R_RS = 0.1 ohm -> ~3.0 A chopping limit per channel.\nOne Kato coil (~22 ohm) draws ~0.55 A at 12 V; a 4-machine Kato double crossover (~2.2 A) runs from a single channel.\nExposed pad (pin 9) = GND: 2x2 array of 0.3 mm vias into the In1 GND plane (land pattern checked against Toshiba P-HSOP8-0405).\nVM (VCOIL) reaches each driver through one via from the In2 VCOIL bus zone under the driver row."
+	(text "TURNOUT DRIVERS: one TB67H450FNG H-bridge per turnout (VM 4.5-44 V, 3.5 A). IN1/IN2 from U1; idle IN1 = IN2 = 0 (outputs off).\nCurrent limit: Iout(max) = VREF / 10 / R_RS. VREF = 5 V * 10k / 16.8k = 2.98 V, R_RS = 0.1 ohm -> ~3.0 A chopping limit per channel (~2.8 A as built: the short 0.2 mm RS trace adds ~5 mOhm).\nOne Kato coil (~22 ohm) draws ~0.55 A at 12 V; a 4-machine Kato double crossover (~2.2 A) runs from a single channel.\nExposed pad (pin 9) = GND: 2x2 array of 0.3 mm vias into the In1 GND plane (land pattern checked against Toshiba P-HSOP8-0405).\nVM (VCOIL) reaches each driver through one via from the In2 VCOIL bus zone under the driver row."
 		(exclude_from_sim no)
 		(at 25.4 271.78 0)
 		(effects
