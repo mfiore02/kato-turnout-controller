@@ -29,9 +29,19 @@ Designed by Mike Fiore.
 | Controller PCB | Done, DRC clean |
 | Controller fab outputs | Gerbers, drill, JLC BOM and CPL in `controller/fab/` |
 | Hub schematic and BOM | Done, ERC clean |
-| Hub PCB | Parts imported and grouped; not laid out yet |
+| Hub PCB | First layout routed, DRC clean; rework pending (see below) |
 | Adapter schematic and BOM | Done, ERC clean |
 | Adapter PCB | Not started |
+
+### Hub PCB to-do (before fab)
+
+- [ ] Move ESD arrays D1–D5 next to the connectors they protect (each between its connector pair,
+      traces routed through the ESD pads, short GND via at each GND pin); re-route the centre
+- [ ] Add a GND pour on F.Cu with stitching vias (only B.Cu has one today)
+- [ ] Silkscreen: CH0–CH7, UPSTREAM (J1), 5V IN +/− (J11), INT OUT pins (J10), jumper functions,
+      board title/attribution and repo QR code
+- [ ] Delete the leftover auto-placement rule areas
+- [ ] Fab outputs, JLC BOM/CPL
 
 ### Design review changes (done)
 

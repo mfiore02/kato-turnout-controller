@@ -5418,7 +5418,7 @@
 		)
 		(uuid "055b37ec-a6b4-4c95-8835-31a961bd5c96")
 	)
-	(label "SC6"
+	(label "SD7"
 		(at 210.82 101.6 0)
 		(effects
 			(font
@@ -5498,7 +5498,7 @@
 		)
 		(uuid "1c6ac94a-15e1-495c-aa45-b614ba507fe3")
 	)
-	(label "SD1"
+	(label "SC0"
 		(at 210.82 43.18 0)
 		(effects
 			(font
@@ -5578,7 +5578,7 @@
 		)
 		(uuid "2363126f-5875-45a6-b91f-5c5bd0f98de2")
 	)
-	(label "SC4"
+	(label "SD6"
 		(at 210.82 106.68 0)
 		(effects
 			(font
@@ -5658,7 +5658,7 @@
 		)
 		(uuid "291f904c-f4b4-4656-8cb6-9b9f27c62ee9")
 	)
-	(label "SD4"
+	(label "SD2"
 		(at 210.82 66.04 0)
 		(effects
 			(font
@@ -6138,7 +6138,7 @@
 		)
 		(uuid "572189ab-27eb-4410-9fad-9550daba163a")
 	)
-	(label "SC3"
+	(label "SC5"
 		(at 210.82 78.74 0)
 		(effects
 			(font
@@ -6418,7 +6418,7 @@
 		)
 		(uuid "7e572221-5019-4dc0-991f-5b3b5e6a9515")
 	)
-	(label "SD6"
+	(label "SD3"
 		(at 210.82 60.96 0)
 		(effects
 			(font
@@ -6648,7 +6648,7 @@
 		)
 		(uuid "937e0af0-e23a-4bfe-89dc-20ce6aed1d68")
 	)
-	(label "SD7"
+	(label "SC3"
 		(at 210.82 58.42 0)
 		(effects
 			(font
@@ -6658,7 +6658,7 @@
 		)
 		(uuid "9797caae-b977-4b61-8f33-e4a738dfd31c")
 	)
-	(label "SD3"
+	(label "SC1"
 		(at 210.82 38.1 0)
 		(effects
 			(font
@@ -6688,7 +6688,7 @@
 		)
 		(uuid "9ac65255-7787-4205-afc6-f8e33a71e1ce")
 	)
-	(label "SC0"
+	(label "SD4"
 		(at 210.82 86.36 0)
 		(effects
 			(font
@@ -6708,7 +6708,7 @@
 		)
 		(uuid "9bbda191-764f-4c01-844e-011a8fe65c97")
 	)
-	(label "SD2"
+	(label "SD1"
 		(at 210.82 40.64 0)
 		(effects
 			(font
@@ -6898,7 +6898,7 @@
 		)
 		(uuid "b0458593-c9c8-4388-9c58-5197c6415542")
 	)
-	(label "SC1"
+	(label "SC4"
 		(at 210.82 83.82 0)
 		(effects
 			(font
@@ -7008,7 +7008,7 @@
 		)
 		(uuid "bf80953d-b95b-4bae-b52f-7a40c46efca1")
 	)
-	(label "SC5"
+	(label "SC6"
 		(at 210.82 104.14 0)
 		(effects
 			(font
@@ -7258,7 +7258,7 @@
 		)
 		(uuid "e4353b61-14c1-4323-9063-86c11ebe2c7c")
 	)
-	(label "SC2"
+	(label "SD5"
 		(at 210.82 81.28 0)
 		(effects
 			(font
@@ -7388,7 +7388,7 @@
 		)
 		(uuid "f3ad601b-406d-4343-8543-faa3d36213e9")
 	)
-	(label "SD5"
+	(label "SC2"
 		(at 210.82 63.5 0)
 		(effects
 			(font
