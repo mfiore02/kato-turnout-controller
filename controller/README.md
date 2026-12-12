@@ -1,0 +1,119 @@
+# Turnout controller
+
+Drives 8 Kato Unitrack turnouts from DCC-EX over I2C, with optional control-panel I/O.
+
+- 8 turnouts per board: TB67H450FNG H-bridges fed from a 10,000 µF coil reservoir
+- Optional panel I/O: 8 momentary buttons + 8 bicolor LED pairs on a 2x10 IDC header (second MCP23017)
+- One shared, diode-ORed interrupt line for button events, so the command station doesn't poll
+- 5 V I2C bus on 5-pin JST-XH, daisy-chained between boards
+
+**Status: Rev A ordered, not yet built or tested.** Schematic ERC clean, PCB DRC clean.
+
+## Board
+
+- 100 × 70 mm, 4 layers, 1.6 mm, JLCPCB stackup **JLC04161H-7628**, HASL lead-free
+- Layers: top (parts and signals), In1 (solid GND plane), In2 (+5V plane, with a VCOIL bus zone
+  under the driver row), bottom (signals)
+- All parts on the top side
+- Three M3 mounting holes (3.5 mm, unplated) at (4, 4), (96, 4) and (4, 57.5) mm, measured from the
+  bottom-left corner. There's no top-right hole (T8's coil-supply vias are there), so support the
+  board behind J12 when plugging in T8.
+- Bottom silkscreen labels every connector and pin; a QR code on top links to this repo
+
+## Connectors
+
+| Ref | Label | Type | Pinout |
+|---|---|---|---|
+| J1 | 12V IN | 5.08 mm screw terminal | marked + and − on the bottom silkscreen |
+| J2, J3 | I2C | JST-XH 5-pin | 1 GND, 2 BUS_5V, 3 SDA, 4 SCL, 5 INT |
+| J5–J12 | T1–T8 | 3.5 mm pluggable terminal | turnout coil pair; plug is DB2EK-3.5-2P-GN-S (LCSC C395828), order separately |
+| J13 | PANEL | 2x10 IDC header | 1, 19 +3V3; 2, 20 GND; odd pins 3–17 BTN1–8; even pins 4–18 LED1–8 |
+
+Coil polarity at J5–J12 doesn't matter electrically. If a turnout throws the wrong way, swap its
+two wires or swap the turnout's states in DCC-EX.
+
+Panel wiring, per turnout:
+- Button: momentary switch from the BTN pin to GND (the MCP23017's internal pull-up is used)
+- LEDs: 3V3 → first LED → LED pin → second LED → GND. Pin high lights the GND-side LED, pin low
+  lights the 3V3-side LED, and high impedance turns both off. The on-board 330 Ω resistor sets the
+  current for both.
+
+## Jumpers
+
+All are solder jumpers, open as shipped.
+
+| Ref | Function | Notes |
+|---|---|---|
+| JP1 | BUS 5V LINK | Lets this board supply BUS_5V through D11, for example to power a differential I2C adapter plugged into J2/J3. D11 blocks the bus from back-feeding the board, so several boards can close JP1. Leave it open if the command station or hub already supplies BUS_5V. |
+| JP2, JP3, JP6 | SDA, SCL, INT pull-ups | Close on exactly **one** device per bus. Leave open on every board behind the hub; the hub has its own pull-ups. With differential adapters, SDA/SCL (JP2, JP3) need one per *segment*; see the [adapter README](../adapter/README.md). |
+| JP4, JP5 | Address A1, A2 | Shared by both MCP23017s on the board. Close to set the bit to 1. |
+| JP7 | U1 A0 | Open = 0, closed = 1 |
+| JP8 | U2 A0 | Open = 1, closed = 0 |
+
+## Addressing
+
+MCP23017 address = 0x20 + A0 + 2·A1 + 4·A2.
+
+With default A0 settings, each board uses an adjacent pair:
+
+| JP5 (A2) | JP4 (A1) | U1 (drivers) | U2 (panel) |
+|---|---|---|---|
+| open | open | 0x20 | 0x21 |
+| open | closed | 0x22 | 0x23 |
+| closed | open | 0x24 | 0x25 |
+| closed | closed | 0x26 | 0x27 |
+
+That gives 4 full boards (32 turnouts with panels) per bus. A driver-only build can leave out U2,
+D5–D9, R12–R27 and J13. JP7 then sets U1's A0 freely, allowing 8 driver-only boards (64 turnouts)
+per bus. Use the [hub](../hub/README.md) for more.
+
+## DCC-EX
+
+- One HAL line per MCP23017: `HAL(MCP23017, vpin, 16, addr)`. For U2 (the panel expander), add the
+  interrupt pin: `HAL(MCP23017, vpin, 16, addr, intPin)`.
+- Turnout *n* uses two U1 outputs: VPIN base + 2(*n* − 1) and the next one up.
+- U2 VPINs: BTN1–4 = GPA0–3, LED1–4 = GPA4–7, BTN5–8 = GPB0–3, LED5–8 = GPB4–7.
+- INT is active low. Each board diode-ORs its U2 interrupts (D9) onto the shared line, so one Mega
+  pin serves every board on the bus.
+- Behind the hub, the HAL address becomes `{I2CMux_n, SubBus_n, addr}`. Copy the exact path from the
+  startup I2C scan.
+
+## Power and wiring rules
+
+- **12 V regulated only.** C8 is rated 16 V. Input is protected by D1 (reverse polarity) and
+  D2 (TVS). The 5 V rail comes from an on-board buck (TPS54202); 3.3 V for the panel LEDs comes
+  from an LDO.
+- **Power every board on a bus together, ideally from one 12 V supply.** An unpowered board on a
+  live bus is back-fed through SDA, SCL and INT and can hang the bus.
+- **Coil timing:** one Kato coil (~22 Ω) draws about 0.55 A at 12 V. A 25 ms throw drops the
+  reservoir to about 10.8 V; a 4-machine double crossover (15 ms) to about 9.4 V. C8 recharges
+  through R4 with a ~1 s time constant, so space route throws at least 250 ms apart.
+- Each channel's current limit is about 2.8 A as built (VREF 2.98 V, 0.1 Ω sense resistor), so one
+  channel can drive a whole double crossover (~2.2 A).
+- R4 limits a stuck-on output to about 100 mA.
+
+## Ordering (JLCPCB)
+
+1. Upload `fab/turnout-controller_gerbers.zip`.
+2. Choose 4 layers, 1.6 mm, stackup JLC04161H-7628.
+3. For assembly (top side), upload `fab/turnout-controller_BOM_JLC.csv` and
+   `fab/turnout-controller_CPL_JLC.csv`.
+4. In the placement preview, check each part's pin-1 marker and fix rotations as needed.
+5. The JLC BOM/CPL cover the SMD parts only. Through-hole parts (C8, J1–J3, J5–J13) are soldered by
+   hand: order them from LCSC with `fab/turnout-controller_BOM_THT.csv`, which also lists the 8
+   J5–J12 mating plugs.
+6. Choose the standard build time; the faster option added about $66 to a 10-board order.
+
+## Bring-up
+
+- Check each turnout's coil resistance before connecting it (about 22 Ω per Kato machine).
+- Tune the throw pulse length on a real turnout and record it here.
+
+## Files
+
+| Path | Contents |
+|---|---|
+| `turnout-controller.kicad_*` | KiCad 10 project: root sheet plus Power, Turnout Drivers, I2C Bus & Expanders, Panel I/O sheets |
+| `turnout.kicad_sym` | Project symbol library |
+| `turnout-controller-bom.csv`, `turnout-controller-schematic.pdf` | Full BOM and schematic |
+| `fab/` | Gerbers and drill, zipped upload, JLC BOM and CPL, THT BOM |
