@@ -29,7 +29,8 @@ Designed by Mike Fiore.
 | Controller PCB | Done, DRC clean |
 | Controller fab outputs | Gerbers, drill, JLC BOM and CPL in `controller/fab/` |
 | Hub schematic and BOM | Done, ERC clean |
-| Hub PCB | Done, DRC clean; fab outputs pending |
+| Hub PCB | Done, DRC clean |
+| Hub fab outputs | Gerbers, drill, JLC BOM and CPL in `hub/fab/` |
 | Adapter schematic and BOM | Done, ERC clean |
 | Adapter PCB | Not started |
 
@@ -41,7 +42,7 @@ Designed by Mike Fiore.
 - [x] Silkscreen: CH0–CH7, UPSTREAM (J1), 5V IN +/− (J11), INT OUT pins (J10), jumper functions,
       board title/attribution and repo QR code
 - [x] Delete the leftover auto-placement rule areas
-- [ ] Fab outputs, JLC BOM/CPL
+- [x] Fab outputs, JLC BOM/CPL
 
 ### Design review changes (done)
 
@@ -174,6 +175,9 @@ Cat5/6 cable: board or hub channel → JST → adapter → Cat5/6 → adapter �
    order them from LCSC with `controller/fab/turnout-controller_BOM_THT.csv`, which also lists the 8 J5–J12 mating plugs.
 6. Choose the standard build time; the faster option added about $66 to a 10-board order.
 
+The hub is ordered the same way with the files in `hub/fab/`, except: choose **2 layers**, 1.6 mm (no
+stackup to pick), and the through-hole parts are J1–J11 (`hub/fab/turnout-hub_BOM_THT.csv`).
+
 ## Bring-up
 
 - Check each turnout's coil resistance before connecting it (about 22 Ω per Kato machine).
@@ -186,4 +190,5 @@ Cat5/6 cable: board or hub channel → JST → adapter → Cat5/6 → adapter �
 | `controller/` | Turnout controller project (KiCad 10): root sheet plus Power, Turnout Drivers, I2C Bus & Expanders, Panel I/O; project symbol library (`turnout.kicad_sym`); full BOM; schematic PDF |
 | `controller/fab/` | Fabrication outputs: gerbers and drill, zipped upload, JLC BOM and CPL |
 | `hub/` | TCA9548A hub project, BOM and schematic PDF |
+| `hub/fab/` | Hub fabrication outputs: gerbers and drill, zipped upload, JLC BOM and CPL, THT BOM |
 | `adapter/` | Differential I2C adapter project, BOM, schematic PDF, and the RJ45 STEP model (`3d/`) |

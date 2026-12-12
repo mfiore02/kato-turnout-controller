@@ -1,0 +1,4 @@
+LCSC Part Number,Quantity,Designator,Description,Footprint
+C157991,9,"J1,J2,J3,J4,J5,J6,J7,J8,J9",JST XH 5-pin vertical,JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical
+C124372,1,J10,INT OUT,PinHeader_1x10_P2.54mm_Vertical
+C474881,1,J11,5V IN (alt),"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
