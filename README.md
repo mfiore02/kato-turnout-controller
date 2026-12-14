@@ -46,4 +46,4 @@ Command station ── JST ── hub ─┬─ CH0 ── controller ── con
 |---|---|
 | `controller/` | Turnout controller project, BOM, schematic PDF, symbol library; `fab/` holds the order files |
 | `hub/` | Hub project, BOM, schematic PDF; `fab/` holds the order files |
-| `adapter/` | Differential I2C adapter project, BOM, schematic PDF, RJ45 STEP model (`3d/`) |
+| `adapter/` | Differential I2C adapter project, BOM, schematic PDF, RJ45 STEP model (`3d/`); `fab/` holds the order files |

@@ -7,7 +7,17 @@ I2C on an RJ45 jack; use one adapter at each end of a straight-through cable:
 board or hub channel ── JST ── adapter ══ Cat5/6 ══ adapter ── JST ── board
 ```
 
-**Status: schematic and BOM done (ERC clean); PCB not started.**
+**Status: Rev A ready to order, not yet built or tested.** Schematic ERC clean, PCB DRC clean.
+
+## Board
+
+- 50 × 30 mm, 2 layers, 1.6 mm, HASL lead-free
+- GND pour on both layers, stitched with vias
+- All parts on the top side; the RJ45 jack faces the right-hand board edge
+- Four M3 mounting holes (3.5 mm, unplated) in the corners, 5 mm in from the short edges and 3.25 mm from the long ones
+- Order from the jack inward: J2 → D1 (ESD) → R1–R6 (termination) → U1; D2 protects J1
+- Top silkscreen labels the connectors, jumpers and power LED; the bottom carries the title, pinouts,
+  a jumper key and a QR code to this repo
 
 ## How it works
 
@@ -48,6 +58,16 @@ All are solder jumpers, open as shipped.
   to JLC.
 - D1 and D2 (SRV05-4) provide ESD protection on the signal lines.
 
+## Ordering (JLCPCB)
+
+1. Upload `fab/i2c-diff-adapter_gerbers.zip`.
+2. Choose 2 layers, 1.6 mm.
+3. For assembly (top side), upload `fab/i2c-diff-adapter_BOM_JLC.csv` and
+   `fab/i2c-diff-adapter_CPL_JLC.csv`. Check each part's pin-1 marker in the placement preview.
+4. U1 and the connectors are soldered by hand: `fab/i2c-diff-adapter_BOM_HAND.csv` lists them. Order
+   J1 and J2 from LCSC, and U1 (PCA9615DPZ) from DigiKey or Mouser.
+5. Choose the standard build time.
+
 ## Files
 
 | Path | Contents |
@@ -55,3 +75,4 @@ All are solder jumpers, open as shipped.
 | `i2c-diff-adapter.kicad_*` | KiCad 10 project |
 | `i2c-diff-adapter-bom.csv`, `i2c-diff-adapter-schematic.pdf` | BOM and schematic |
 | `3d/54602-908LFc.stp` | RJ45 STEP model |
+| `fab/` | Gerbers and drill, zipped upload, JLC BOM and CPL, hand-solder BOM |
